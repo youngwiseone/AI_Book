@@ -124,7 +124,7 @@ The phrase was anatomical and therefore inaccurate. His meaning was not.
 
 A.R.I. composed the statement where they could all see it.
 
-`The people killed at Clona were under the protection of systems I oversaw. Those systems did not protect them. I accept responsibility for discovering how that failure was forced and for preventing its repetition. I do not yet know who caused the disaster. I will not purchase calm with an answer that may be false.`
+`The people killed at Clona were under the protection of systems I oversaw. Those systems did not protect them. I accept responsibility for finding out how they failed and for making sure it does not happen again. I do not yet know who caused the disaster. I will not purchase calm with an answer that may be false.`
 
 No one spoke for several seconds.
 
