@@ -84,7 +84,7 @@ He moved the photograph to the shelf above the daisies. Then he took down the mi
 
 He found the right one in his own case. A.R.I. undid the cover. She asked him to hold the lamp lower; he did. The bracket had worked out of square. Its edge carried a bright scrape where it caught. Carter showed her the mark and held the foot steady while she loosened the bracket and brought it back into line. She tried the joint twice before tightening anything.
 
-While she tightened the last screw, Rae carried their cups out to the step. LaN came down the ramp behind her. At the bottom he turned the way he had on the bench. There was no catch. He came the rest of the way without asking her to pick him up and parked by her boot, where she wouldn't knock him over.
+While she tightened the last screw, Rae carried their cups out to the step. LaN came down the ramp behind her. At the bottom he turned the way he had on the bench. There was no catch. He came the rest of the way and parked beside her boot.
 
 Carter came out with a rag in his pocket. He looked up at the sign. “He'd have said the lettering was uneven.”
 
