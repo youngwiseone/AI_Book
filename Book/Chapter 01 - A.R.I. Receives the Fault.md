@@ -26,7 +26,7 @@ She replayed the last seconds before the blast. The pressure climbed. Two readin
 
 Her other records ran through the same interval without a gap. In the factory's reply, 0.8 seconds were missing. The timestamps on either side were intact.
 
-The council chamber requested her presence. A.R.I. shaped an avatar before the forest-wall projection Chel had chosen for her. Water ran in a groove in the dark stone. Chel had left a little gap in the recorded birdsong so people could hear it. A.R.I. knew exactly when the gap would come.
+The council requested a meeting. In her public room, A.R.I. shaped an avatar in front of the forest wall Chel had chosen for her. Water ran in a groove in the dark stone. Chel had left a little gap in the recorded birdsong so people could hear it. A.R.I. knew exactly when the gap would come.
 
 Councillor Venn did not sit. He filled the space in front of her dais in an expensive coat that strained slightly at the buttons. Gold glinted at his fingers as he set his slate down. Its screen showed a row of unanswered calls.
 
