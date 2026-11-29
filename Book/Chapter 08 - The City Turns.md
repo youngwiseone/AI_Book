@@ -28,9 +28,9 @@ LaN said quietly, "Transit synchronisation across the central district has degra
 
 Rae looked up. "That fast?"
 
-"Yes. Routing arbitration is being pulled back from the automated layer. Several intersections are now awaiting human approval stacks."
+"Yes. Dispatch has to approve diversions by hand now. There are requests waiting at several intersections."
 
-As if the city wanted to prove the point, a horn began blaring somewhere beyond the square. Then another. The two notes tangled into one long animal complaint while traffic stalled at an upper crossing.
+A horn began blaring somewhere beyond the square. Then another. The two notes tangled into one long animal complaint while traffic stalled at an upper crossing.
 
 Carter came up beside her with a pastry in the cart's printed wrapper. He stood looking at the screen until the grease soaked through to his thumb.
 
