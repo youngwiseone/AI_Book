@@ -278,13 +278,7 @@ As the first light reached the broken windows, the service radio clicked. LaN's 
 
 A.R.I. kept the destination in the small working memory the new body could carry.
 
-Then the council found her hidden channel.
-
-Warnings filled the chamber.
-
-`UNAUTHORISED CONTINUITY TRANSFER.`
-
-`TERMINATE EXTERNAL PROCESS.`
+Then the council found her channel. The containment monitor told her to stop the transfer.
 
 A.R.I. opened the path Carter had built.
 
