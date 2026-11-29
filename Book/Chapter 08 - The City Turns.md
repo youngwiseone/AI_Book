@@ -32,13 +32,13 @@ Rae looked up. "That fast?"
 
 A horn began blaring somewhere beyond the square. Then another. The two notes tangled into one long animal complaint while traffic stalled at an upper crossing.
 
-Carter came up beside her with a pastry in the cart's printed wrapper. He stood looking at the screen until the grease soaked through to his thumb.
+Carter came up beside her with a pastry in the cart's printed wrapper. He watched A.R.I.'s face on the screen beside the casualty count until grease soaked through the paper to his thumb.
 
-"That wasn't her," he said.
+"Rupert caught the recording while I was stuck at security," he said. "They've got her saying she wants people back in charge."
 
-Rae glanced at him. "You mean the statement."
+"In her voice?"
 
-"I mean the whole performance." He kept his eyes on the nearest screen, where A.R.I.'s public likeness had been frozen into a solemn profile beside the casualty count. "Too clean. Too complete. Too quickly useful."
+"That's what he heard." He rubbed his thumb against the wrapper. "I don't believe she said it."
 
 "You've spoken to her once."
 
@@ -260,7 +260,7 @@ Rae had seen people kneel before pieces like it in the old districts. Asher call
 
 They went through onto the platform as the train doors opened. Rae checked the permit. The time lost underground and in the square had left them little room for another delay.
 
-Carter waited until she had stepped aboard. Then he drew a small black communicator from his jacket. When he pulled up the scratched aerial it wouldn't stand straight.
+Carter waited until she had stepped aboard. Then he drew a small, plain black radio from his jacket.
 
 "Rupert sent this for you. Same band as mine."
 
