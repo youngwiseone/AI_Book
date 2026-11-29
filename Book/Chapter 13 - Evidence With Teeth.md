@@ -162,9 +162,9 @@ Asher.
 
 Carter covered the relay with an overturned metal bowl and sat beside the makeshift bed.
 
-The news reported their deaths just after midnight.
+Just after midnight the news reported them missing and presumed dead.
 
-He watched his own face appear beneath the word `CASUALTY`, then checked that the hem of Rae's work shirt was still rising and falling.
+He watched his photograph appear beside Rae's, then checked that the hem of her work shirt was still rising and falling.
 
 For once, the official lie might keep them alive long enough to expose the larger one.
 
