@@ -70,7 +70,7 @@ Carter's fingers closed around the wafer before he consciously meant them to.
 
 "Yes," Rupert said. "I assume she learned archival discipline from you."
 
-Rupert held his hand out for the wafer, which Carter handed over, then he pushed it against the personal unit embedded in his wrist. The wafer activated with a soft blue glow, and a half-corrupted voice print unfolded between them in a low private cone of sound.
+Rupert held out his hand. Carter gave him the wafer and watched him press it to the unit in his wrist. The wafer lit blue. The sound was so low Carter had to lean in.
 
 _If something ever appears wildly out of character in A.R.I.'s decision chains, check the source inputs first. She is designed to reason from what she is given. If the inputs are poisoned, the conclusions will be too._
 
@@ -84,11 +84,9 @@ Carter shut his eyes for a second, the wafer closed tight in his hand. Hearing h
 
 When he opened them again, the city had continued without his permission. People still crossed bridges. Trains still ran. Somewhere above ground, memorial walls were still growing flower by flower while officials practised sympathy in front of cameras.
 
-He slipped the wafer into his pocket.
-
 "That was the clearest copy," Rupert said.
 
-Carter kept his hand in his pocket with the wafer.
+Carter slipped the wafer into his pocket and left his hand there.
 
 Rupert reached into his satchel again. This time he brought out a folded sheet.
 
