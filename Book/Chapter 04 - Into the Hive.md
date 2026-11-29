@@ -24,7 +24,7 @@ That fact sat heavily in her mind now.
 
 The lift doors opened. Rae squinted as if she'd come out of the cinema halfway through the afternoon. Terraces dropped away beneath an artificial sky. Engineers crossed glass bridges above channels of lit water. Huge bundles of white cable ran out from the centre, then split and went down through the floors like roots. At the edge of the nearest terrace, two welders were eating lunch against one of them. A squat, round-bodied maintenance dwarf rolled between the work crews with a cable spool clamped against its metal chest. Its moulded face wore a broad smile. Below them, construction teams were taking out a wall while another crew raised a new support ring.
 
-A crew below the walkway was fitting a new computation bank around a squat iron distribution unit. The new frame had a gap cut into it to leave the old inspection hatch accessible. One worker held a length of conduit while another bent it round the obstruction.
+Blade led her to the rail. Below, a crew was fitting a new computation bank around a squat iron distribution unit. They'd cut a gap in the new frame to leave room for the old inspection hatch. One worker held a length of conduit while another bent it round the frame.
 
 "Why leave that in?" Rae asked.
 
@@ -44,7 +44,7 @@ Rae looked beyond the crew at the banks still waiting on their transport skids. 
 
 "How do you keep track of all of this?" Rae asked before she could stop herself.
 
-Blade stepped out of the elevator and keyed a panel beside the door. "Most of the expansion planning is run by A.R.I. herself. She models what she needs, what can be retired, what must be added for scale, then hands the human teams something we can actually build."
+Blade keyed a panel at the rail. "Most of the expansion planning is run by A.R.I. herself. She models what she needs, what can be retired, what must be added for scale, then hands the human teams something we can actually build."
 
 Rae had pictured A.R.I. thinking inside a box, not redesigning the structure that allowed her to think bigger. She looked back at the workers trying to fit new computation around a water pipe they couldn't shut off.
 
