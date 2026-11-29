@@ -108,7 +108,7 @@ The first office had been emptied. Storage wafers, personal terminals, and even 
 
 "Search teams label what they take."
 
-In the second office, the removals had been less careful. A cabinet stood open with one hinge torn away. Somebody had pulled the obvious data blocks and overlooked the mechanical duty roster fixed inside the door.
+In the second office, the removals had been less careful. A cabinet stood open with one hinge torn away. Somebody had pulled the obvious data blocks and overlooked the paper duty roster clipped inside the door.
 
 Rae photographed it where it hung, then took a second image wide enough to include the door and its bent hinge. LaN lit the reverse while she checked for an erased entry.
 
