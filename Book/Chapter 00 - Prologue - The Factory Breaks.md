@@ -36,7 +36,7 @@ The lights went out. When they came back the web had reached the roof. A piece o
 
 The pressure reading disappeared. In its place a blue ring made one turn.
 
-The woman outside reached in again. All he could see of her now was one hand.
+On the far side of the shutter the woman reached in again. All he could see now was her hand.
 
 Then the floor came up.
 
