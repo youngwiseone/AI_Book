@@ -8,7 +8,7 @@ The hall door pulled hard against Rae's hand. She braced it with her hip while A
 
 Inside, someone was dragging chairs out of a store cupboard. A kettle hissed on a folding table. The hall smelled of damp coats and the cabbage from whatever had occupied it before them.
 
-Tom Vale stood beside a noticeboard, trying to make a drawing pin penetrate the wall. He gave up and used a hole already there.
+Tom Vale was trying to push a drawing pin into the noticeboard. He gave up and used an old hole.
 
 "Didn't know what name to put on yours," he told A.R.I. "The form wanted a surname."
 
@@ -58,7 +58,7 @@ He tapped the appeal receipts.
 
 A.R.I. had been watching the notice come down. Now she looked at the map.
 
-The freight lane was marked in red through two rows of bedrooms. Someone had added times along it in pencil. Two, three, four in the morning. A bend at the end had been rubbed through the paper.
+A red line ran between two rows of houses. Someone had pencilled times along it. Two, three, four in the morning. At the bend the paper had worn through.
 
 "That route reduced the journey to the north depot," A.R.I. said. "It also kept heavy vehicles away from the clinic entrance."
 
