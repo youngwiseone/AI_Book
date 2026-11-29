@@ -54,7 +54,7 @@ He opened a drawer, withdrew a syringe, and drove it into his own arm with the b
 
 Rae flinched despite herself.
 
-Blade gave a short, humourless snort. The empty vial sailed across the room and struck a dartboard on the far wall, where it joined several others already embedded there like trophies from a private war. Up close, the signs of strain were impossible to miss: blistering at the edge of the collar, a faint tremor in the shoulder, the rigid care with which he lowered himself back into the chair.
+Blade gave a short, humourless snort. The empty syringe hit the dartboard on the far wall with a dry tap and hung there among the others. Up close, the signs of strain were impossible to miss: blistering at the edge of the collar, a faint tremor in the shoulder, the rigid care with which he lowered himself back into the chair.
 
 Bio-enhancers had taught Rae early that power loved soft language. `Adjustment`. `Optimisation`. `Necessary risk`. Then came the hidden bruises, the pills, the shaking hands when the medication wore thin.
 
