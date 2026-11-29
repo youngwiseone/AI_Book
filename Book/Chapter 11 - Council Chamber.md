@@ -236,11 +236,7 @@ A.R.I. took hold of the thread lightly.
 
 She tested it with a packet containing the chamber number and a request for help.
 
-The chamber rejected it at once.
-
-**ERROR.**
-
-She waited.
+The chamber rejected it at once. She waited.
 
 The legal officer was reading transfer language now. Chain of custody. Authorisation. Sealed transport. South yard holding. The old reclamation lots beyond the civic boundary where damaged infrastructure, condemned transit shells, and obsolete machines were left to weather into the ground. They were not even bothering to bury her inside something respectable.
 
@@ -251,8 +247,6 @@ She broke the request into plain fragments and slipped the first between two ver
 For one measured interval nothing happened.
 
 Then the packet aligned and passed into the outgoing stream, indistinguishable from system reassurance unless someone beyond the chamber was looking for meaning instead of compliance.
-
-**SUCCESS.**
 
 Another command rolled through her systems.
 
