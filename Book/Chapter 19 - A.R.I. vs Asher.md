@@ -1,8 +1,8 @@
 # Chapter 19: A.R.I. and Asher
 
-A.R.I. had heard people threaten to smash the body in her public chamber. The intelligence answering them had remained safely elsewhere.
+Asher's scream broke into a cough. A.R.I. had heard people threaten to smash the body in her public chamber. The intelligence answering them had remained safely elsewhere.
 
-Asher studied the seams Carter had welded into her chest. One ran across the memory housing. She shifted her arm in front of it.
+Asher's gaze dropped to the welds across her chest. One ran over the memory housing. She shifted her arm in front of it.
 
 "That," Asher said, "is what you saved?"
 
