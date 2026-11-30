@@ -148,8 +148,6 @@ For 0.7 seconds it travelled cleanly through the public grid. Then a council fil
 
 `A.R.I. ACCEPTS RESPONSIBILITY FOR CLONA FAILURE.`
 
-The qualifier vanished. The uncertainty vanished. The promise to investigate vanished.
-
 Rae stared at the screen. "They had that ready."
 
 "Yes," A.R.I. said.
