@@ -166,7 +166,5 @@ Just after midnight the news reported them missing and presumed dead.
 
 He watched his photograph appear beside Rae's, then checked that the hem of her work shirt was still rising and falling.
 
-For once, the official lie might keep them alive long enough to expose the larger one.
-
 
 
