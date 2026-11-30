@@ -90,7 +90,7 @@ The name alone was enough to sour the room.
 
 "I was told to ask for your help regarding A.R.I.," Rupert said.
 
-Carter nearly choked on the coffee. He coughed, splattered some across the table, and swore as Rupert recoiled in horror for the sake of his suit.
+Carter coughed coffee across the table and onto Rupert's cuff. He tore two sheets off the kitchen roll, gave Rupert one and used the other on his beard.
 
 "What? You want me to look at an AI?" Carter barked. "You know how much I dislike that artificial nonsense."
 
