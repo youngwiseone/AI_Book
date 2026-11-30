@@ -12,9 +12,9 @@ She aimed towards the sound. Her heel caught on a loose cable. She lifted her fo
 
 "LaN?"
 
-Something breathed behind the dead assembly line.
+Something drew a breath behind the dead assembly line. A thin whistle carried on after it.
 
-A shoulder scraped against the edge of a machine. The breathing stopped. Something shifted its weight, metal dragged across metal, and the figure came through sideways. LaN’s trapped light swept the floor before turning up into its face.
+A shoulder scraped the edge of a machine and the whistle cut off. The figure came through sideways, dragging metal against metal. LaN’s light passed over Rae’s boots, then swung up beneath its jaw.
 
 Rae tried to make sense of the figure before it reached her. None of the proportions matched the body she had trained to fight. Its right arm hung almost to the floor, thickened with braided muscle and dark plates grown directly through the skin. A second elbow folded against its ribs. Metal struts entered at the spine and reappeared along the neck. One side of its face was uncovered and twisted with pain. The other had been rebuilt around a jaw that did not fit.
 
