@@ -122,9 +122,11 @@ The legal officer had stopped writing. He watched the glass too.
 
 A.R.I. turned back to the bench.
 
-"If the aim is public reassurance, I can issue a statement acknowledging the scale of the disaster, the dead, and the need for continued forensic review."
+"Put my statement on the record," A.R.I. said. "The whole thing. I said I did not yet know who caused the disaster."
 
-"Insufficient," Sera said.
+The legal officer lowered his pen to the page.
+
+"This hearing concerns what you will say next," Sera said.
 
 "I will not state as fact what remains unproven," A.R.I. said.
 
