@@ -80,9 +80,9 @@ He handed the wafer back to Carter without comment.
 
 Chel's voice. Frayed by compression, but hers.
 
-Carter shut his eyes for a second, the wafer closed tight in his hand. Hearing her like that, even through distortion and age, felt like being thrown a piece of her he had not known the world had left behind.
+Carter shut his eyes. The corner of the wafer pressed into his palm.
 
-When he opened them again, the city had continued without his permission. People still crossed bridges. Trains still ran. Somewhere above ground, memorial walls were still growing flower by flower while officials practised sympathy in front of cameras.
+When he looked up, the train had passed the first mourning wall. On the next platform, someone had propped three bunches of flowers against the timetable post.
 
 "That was the clearest copy," Rupert said.
 
