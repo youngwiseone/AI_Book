@@ -176,7 +176,9 @@ The support frame unlocked section by section. Tubes withdrew from their body, s
 
 The house groaned around the shift in weight.
 
-Rae remembered a sunlit training room and Asher kneeling to tell her that strength came in many forms. *I chose this path so others would not have to.*
+Rae remembered catching her heel on a seam in the training mat. Asher had stopped the lesson to check her wrist. When she asked for arms like theirs, they were still holding it.
+
+*I chose this path so you wouldn't have to.*
 
 "You promised me," she said.
 
