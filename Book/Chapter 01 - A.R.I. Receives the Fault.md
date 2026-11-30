@@ -50,11 +50,9 @@ Venn sent a photograph of the transfer slip the woman had brought. Below her hus
 
 A.R.I. could have listed the dead. Two hundred and fourteen confirmed. Fifty-seven more in critical decline. Twenty-six had escaped the outer lanes, though none without injury. She could have recited ages, occupations, next of kin, debt burdens, medication schedules, and the precise minute each family had been notified. Instead she said, "Yes."
 
-The answer pleased them more than it should have.
+Venn turned his slate over. The list of unanswered calls disappeared under the investigation order. It already named the bio-enhanced officials who would oversee the response.
 
-They informed her that a government team would take control of the investigation.
-
-Bio-enhanced officials would oversee the response directly. Evidence access would be limited until the council determined what information could safely enter the public record. Venn asked for the access restriction to be entered before the next public briefing. Nobody asked when it would be reviewed.
+Evidence access would be limited until the council determined what information could safely enter the public record. Venn asked for the access restriction to be entered before the next public briefing. Nobody asked when it would be reviewed.
 
 A.R.I. let a beat of silence settle across the chamber, then said, "On what basis was the investigative authority reassigned?"
 
