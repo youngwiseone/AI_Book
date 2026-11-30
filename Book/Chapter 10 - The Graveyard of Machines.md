@@ -90,11 +90,11 @@ He took his hand away from the cutters.
 
 Carter stopped.
 
-"There aren't any workers left," he said.
+"I haven't seen anyone down here," he said.
 
 "Clarify."
 
-"The factory exploded. You were damaged. It happened yesterday."
+"The factory blew up yesterday. I've only just got in."
 
 The weak display changed pattern as the unit processed this.
 
