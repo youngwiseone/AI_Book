@@ -260,11 +260,11 @@ When she returned the handset, A.R.I. turned from the window.
 
 "Yes."
 
-A.R.I. looked at the name Rae had written down.
+A.R.I. looked at the date on the back of the receipt.
 
 "Give him the unedited statement as well. The one I actually sent."
 
-Rae added it to the request.
+Rae wrote it beneath the date.
 
 Carter sat beside Rupert again. "Doesn't bring them back."
 
