@@ -236,7 +236,13 @@ He asked which investigator. Rae read the name and case reference from her recei
 
 "And if it goes back exactly as it was, where do I take the fourth appeal?"
 
-Across the corridor A.R.I. stood at the window, listening.
+Rae caught A.R.I.'s eye across the corridor and beckoned her over.
+
+"Can she listen?" Rae asked.
+
+"If she likes."
+
+Rae held the handset between them.
 
 "Clear her name if she didn't do it," Tom said. "That doesn't settle who should run our street."
 
@@ -252,13 +258,11 @@ Rae turned the notice over on LaN's screen. She still thought the city needed A.
 
 He gave her the date of the next residents' meeting. She wrote it on the back of the evidence receipt.
 
-When she returned the handset, A.R.I. turned from the window.
+When Rae returned the handset, A.R.I. looked at the date on the back of the receipt.
 
 "He would still have removed me."
 
 "Yes."
-
-A.R.I. looked at the date on the back of the receipt.
 
 "Give him the unedited statement as well. The one I actually sent."
 
