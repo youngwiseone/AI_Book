@@ -210,15 +210,11 @@ LaN's scan passed over the central rig. "The gel reservoir is warm. Heater still
 
 "The heating prevents a reliable estimate."
 
-Rae moved her lamp down to the floor. Fire dust covered the tiles. Four clean arcs showed where the cradle's feet had been dragged through it. Under the nearest foot, a crushed strip of evidence tape carried the search team's seal.
+Rae moved her lamp down to the floor. Fire dust covered the tiles. Four clean arcs showed where the cradle's feet had dragged through it. The nearest foot pinned a strip of evidence tape. The search team's seal was creased down the middle.
 
-She photographed that before touching anything else.
+She photographed the seal, then drew back until the whole arc was in frame.
 
-"They moved this after the search team marked the room."
-
-"Yes."
-
-"Keep the raw scan. Not just your estimate."
+"The tape was down before the cradle moved. Keep the raw scan."
 
 Rae opened the cradle's lower panel. A row of tissue-threaded relays sat behind it, each one carrying two authority structures. The first imitated A.R.I.'s civic permissions. The second used wartime biological coordination code.
 
