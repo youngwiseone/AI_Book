@@ -1,10 +1,8 @@
 # Chapter 20: The Cost of Becoming More
 
-The city spent the day discovering how many of its citizens had never been alone inside their own bodies.
+By midmorning the queue outside the northern ward had reached the kerb. A clipboard went down the line, from people asking to have their modifications taken out to people asking to keep them. As it passed Rae, she caught one answer. Under *When did your symptoms begin?* someone had written *When did I start hearing myself again?*
 
-Clinics overflowed by midmorning. At the northern ward, the same clipboard was passed to people begging to have their modifications taken out and people begging to keep them. Under *When did your symptoms begin?* someone had written *When did I start hearing myself again?*
-
-At the northern ward entrance, a security attendant asked A.R.I. her name and checked it against his slate. The notice still ordered her returned to council custody.
+At the doors, a security attendant asked A.R.I. her name and checked it against his slate. The notice still ordered her returned to council custody.
 
 "Wait here," he said.
 
