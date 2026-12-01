@@ -188,7 +188,7 @@ He stopped the recording and put the recorder back in his coat. It sounded like 
 
 Before he moved on, he took an image of the damaged arm and the western door. He left the lamp pointing at the unit while he opened the next machine.
 
-The same bridge appeared inside. Then another. Every emergency unit he checked had carried one. Some had been fitted months before Clona. Maintenance marks showed the work had been performed in ordinary scheduled service, hidden among upgrades approved by government procurement.
+The same bridge sat under the next inspection plate. He found another in the unit beside it. The service dates went back months before the blast. Maintenance marks showed the work had been performed in ordinary scheduled service, hidden among upgrades approved by government procurement.
 
 One had the old fitting drawn on its inspection card, with a cross through it and the replacement part number written underneath. A mechanic had initialled the change. There was a neat tick beside the movement test.
 
