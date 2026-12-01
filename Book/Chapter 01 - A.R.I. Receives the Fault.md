@@ -16,7 +16,7 @@ A.R.I. widened the view. Someone had stretched a striped awning over the service
 
 "Not while you keep sending vans down here. And get someone to meet us. We've got a frame in the back."
 
-She held the next delivery. The van already in the lane took two goes to finish its turn. By the time it cleared, a nurse had walked the route from the front doors to the beds and called her back. The new route took longer than the one A.R.I. had rejected.
+She held the next delivery. The van already in the lane took two goes to finish its turn. By the time it cleared, a nurse had walked the route from the front doors to the beds and called her back. At dispatch, A.R.I. had passed over the front entrance because it would take longer.
 
 When the handover came through, A.R.I. kept her first instruction on the report. She added the crew's correction and marked the rear entrance unavailable for support-frame transfers until somebody could look at it.
 
