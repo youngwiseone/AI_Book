@@ -36,7 +36,7 @@ LaN tested his repaired limb. It moved with a slight hitch but remained attached
 
 "This was also your answer when I asked about anaesthetic."
 
-Carter brought Rae tea in a mug with a cracked handle. He did not ask how she felt. He had already checked her bandages twice while pretending to look for tools.
+Carter brought Rae tea in a mug with a cracked handle. She got both hands round it. When her ribs caught, his hand stayed under the mug until she could breathe again.
 
 On the main bench, beneath a steel bowl, waited the relay from Clona.
 
