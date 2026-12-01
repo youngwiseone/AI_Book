@@ -30,7 +30,7 @@ Blade Nathan entered last. He did not sit with the council. He took a place to o
 
 There was one more presence in the chamber.
 
-A.R.I. noticed it first as a flaw in the smoked glass of the upper gallery: a broken shape where the shadows did not agree. When it moved, the motion came in corrections, as though different parts of the body answered different instructions. A drape of dark fabric hung from shoulders that did not align. One hand rested on something long and rigid. Cane, brace, support frame. The air carried antiseptic, old metal, and the thin scorched trace of tissue once too near heat.
+A.R.I. noticed it first as a flaw in the smoked glass of the upper gallery: a broken shape where the shadows did not agree. When it moved, one shoulder dipped under the dark cloth, then jerked back up. The other barely moved. A hand tightened around something long and rigid. Cane, brace, support frame.
 
 The chamber identified everyone at the bench. The gallery carried no names. A.R.I. enlarged the image, but the glass broke the visible features into reflections. She could not identify the watcher.
 
