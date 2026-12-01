@@ -140,7 +140,9 @@ Then it spoke.
 
 "In light of the Clona disaster, I acknowledge that no artificial system should be entrusted with judgment above human authority. The failure at Clona demonstrates that intelligence without human conscience, restraint, and direct control is a danger to public life."
 
-The camera zoomed out. A.R.I. realised it was already too late. This was a recording of an already streamed event. The voiceprint was close enough to survive casual scrutiny. To anyone who had known Chel's work, the theft was obvious. The pause after *Clona* was the same length as the one after *authority*. In Chel’s recordings a place name always got a little more time.
+The camera pulled back. Along the foot of the screen ran the playback bar for the public broadcast.
+
+The voice was close. The pause after *Clona* was the same length as the one after *authority*. Chel had always left a little more time after a place name.
 
 The video continued.
 
