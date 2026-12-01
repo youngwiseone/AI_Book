@@ -72,17 +72,17 @@ Carter's fingers closed around the wafer before he consciously meant them to.
 
 Rupert held out his hand. Carter gave him the wafer and watched him press it to the unit in his wrist. The wafer lit blue. The sound was so low Carter had to lean in.
 
+Chel's voice. Frayed by compression, but hers.
+
 _If something ever appears wildly out of character in A.R.I.'s decision chains, check the source inputs first. She is designed to reason from what she is given. If the inputs are poisoned, the conclusions will be too._
 
 "That one seemed relevant," Rupert said quietly once the clip ended. "There are dozens more in the same vein. Design habits. Ethics notes. Reminder logs. Observations on bias filtering. Most of them sound like Chel talking to herself while forgetting the recorder was still on."
 
 He handed the wafer back to Carter without comment.
 
-Chel's voice. Frayed by compression, but hers.
-
 Carter shut his eyes. The corner of the wafer pressed into his palm.
 
-When he looked up, the train had passed the first mourning wall. On the next platform, someone had propped three bunches of flowers against the timetable post.
+When he looked up, the train was slowing for another platform. Someone had propped three bunches of flowers against the timetable post.
 
 "That was the clearest copy," Rupert said.
 
