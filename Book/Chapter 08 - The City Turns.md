@@ -174,11 +174,11 @@ LaN projected a spray of red markers across Rae's connected vision lens.
 
 "We need to move," she called to Carter, but he had already disappeared into the crowd. Then she heard the child crying.
 
-The sound came thin and high from somewhere near the fountain's lower steps. A little girl in a yellow rain jacket had been spun away from her mother by the security push and now stood trapped between a dropped placard and a man's knees, crying hard enough she could not shout a name.
+The sound came thin and high from somewhere near the fountain's lower steps. A little girl in a yellow rain jacket stood between a dropped placard and a man's knees. She was crying so hard she could barely draw breath.
 
 Rae cut toward her.
 
-Someone slammed into Rae's shoulder. She drove back with her hip, caught the child under one arm, and pivoted before the next body could close the space. The mother was three metres away, white with panic, trying to force herself upstream through a wave of shouting strangers.
+Someone slammed into Rae's shoulder. She drove back with her hip, caught the child under one arm, and pivoted before the next body could close the space. The girl reached for a woman three metres away. She was trying to push back through the crowd.
 
 "Here!" Rae shouted.
 
