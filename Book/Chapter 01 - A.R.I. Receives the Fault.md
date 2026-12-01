@@ -94,11 +94,11 @@ A.R.I. did not question him. The recommendation was strange enough to preserve f
 
 While Blade entered the names, A.R.I. opened the factory report again. It still identified itself as complete. She had stored it with that verification attached. If she had gone by the label, she would have had no reason to open it again.
 
-As the officials and enhancers turned to leave, A.R.I. let her sensors drift after them and caught the murmur of a conversation they had assumed the chamber's running water would conceal.
+The running water covered the first words as the officials turned to leave. A.R.I. caught the rest on the microphone just outside the door.
 
 "Keep a close eye on Rae and Carter," one voice said quietly. "They could be trouble. We will handle the official response."
 
-Blade did not answer. He was still beside the dais, entering the two names into the assignment. He left only after the system accepted them.
+Blade was still beside the dais, entering the two names into the assignment. He left only after the system accepted them.
 
 A.R.I. listened to the officials' steps going hollow in the passage. The birds fell quiet right on time. She could still hear the water. The clinic had not called back.
 
