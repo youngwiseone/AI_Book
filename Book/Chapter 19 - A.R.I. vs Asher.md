@@ -112,7 +112,7 @@ Pain entered as warning pressure, temperature, and cascading fault. It was not h
 
 Carter jammed his wrench across the soldier's wrist actuator. Rae struck the knee. LaN interrupted the nearest control link and the soldier collapsed, gasping apologies from the floor.
 
-Then the pump beneath her collar slowed.
+The pump under the fallen soldier's collar began to miss beats.
 
 "Don't turn it off," she said.
 
