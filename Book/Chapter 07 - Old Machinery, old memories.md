@@ -230,7 +230,7 @@ Rupert looked at him then, fully, without his usual half-performance of elegance
 
 "I know," Rupert said.
 
-The roar above them grew louder. Not louder in volume alone, but in texture. More voices joining. More edges.
+The roar above them swelled. A single voice broke clear, then the others came in and buried it.
 
 "Rae went ahead?" Carter asked.
 
