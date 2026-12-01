@@ -12,7 +12,7 @@ To A.R.I., his hidden architecture had always been visible.
 
 She had kept the secret because he asked her to.
 
-His equipment checks still reached the containment monitor. A.R.I. could read them during verification, but her reply carried only the monitor's required acknowledgement. Rupert could not know whether she had seen the fields he left for her. His last check named the cafe.
+Until tonight, his equipment checks had reached the containment monitor. A.R.I. could read them during verification, but her reply carried only the monitor's required acknowledgement. Rupert could not know whether she had seen the fields he left for her. His last check named the cafe.
 
 They had moved her while she was in stasis. Between periods of darkness, the containment monitor had registered a transport battery, a chain-of-custody seal and, finally, an unfamiliar power supply. The delivery record named the south reclamation yard. The partition still called itself 5618X. It no longer occupied the hearing room beneath the Hive.
 
