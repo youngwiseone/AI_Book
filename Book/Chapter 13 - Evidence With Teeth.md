@@ -148,7 +148,7 @@ The crushed vial was still sealed in its sleeve. Beside it, the relay LaN had li
 
 Carter turned the coat over. The right pocket was gone.
 
-"It was crushed. I still have the photographs of it in the rack."
+"He stepped on it," LaN said. "I still have the photos from before Rae took it out of the rack."
 
 "Keep them. Don't clean them up."
 
