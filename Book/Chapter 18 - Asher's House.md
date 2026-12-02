@@ -40,11 +40,9 @@ At the doorway, LaN touched her wrist. Rae lowered her arm and let him climb dow
 
 Rae entered and stopped.
 
-They sat inside a support frame bolted through the floor. Tubes entered their back and arms. Mechanical braces held the weight of shoulders widened far beyond human proportion. Skin had been stretched over grafted muscle and armour until it shone. One hand remained nearly ordinary. The other rested on the floor, taloned fingers long enough to close around Rae's torso.
+Asher sat in a support frame bolted through the floor, tubes running into their back. One hand hung over the side. Its talons rested on the floor.
 
-Asher's face was still there among it all.
-
-Older. Pulled unevenly by changes beneath the skin. But theirs.
+Then they turned their head. Their face was older. Pulled unevenly by the grafts. But still theirs.
 
 Below their ribs, a new plate covered the place where Rae remembered a regulator housing. She had changed its filters as a teenager, trying not to hurt them when she tightened the catch.
 
