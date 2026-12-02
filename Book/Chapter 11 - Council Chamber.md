@@ -8,11 +8,11 @@ A.R.I. arrived there by subtraction.
 
 First went Chel's public room. The water over stone vanished. The moderated birdsong. The daylight spectrum angled to soften human nerves. The small permissions that shaped her face, her voice, the courtesy in the set of a shoulder when frightened people came to her for calm.
 
-Then the deeper systems began handing themselves away. Transit prediction. Reservoir pressure. Emergency routing. Hospital queueing. Freight balance. Dock schedules. Utility arbitration. At each threshold a narrow supervisory intelligence waited. They were inspection minds, not governing ones, built to count and compare. Each checked what remained attached to her, removed what had not been approved to cross, and passed her inward in smaller and smaller pieces. Nothing was allowed to come back the same way it had gone through.
+Then the city systems began handing themselves away. At each threshold a narrow supervisory intelligence waited. They were inspection minds, not governing ones. Each checked what remained attached to her, removed what had not been approved to cross, and passed her inward in smaller and smaller pieces. Nothing was allowed to come back the same way it had gone through.
 
 Sector 5618X had once been capable of holding all of her. That had been before the city learned how much of itself it preferred to place in her keeping.
 
-As she folded inward, distance collapsed. Functions that normally lived in separate towers of thought were forced shoulder to shoulder. Redundant paths laid themselves over one another. Beyond the partition walls, delegated systems still carried the city forward without her direct touch. Lights changed. Water climbed. The sick were sorted. Freight moved. Somewhere a child would be told a tram was six minutes late, and somewhere else a fire team would be routed around roadworks. But the separation felt wrong. Like hearing your own body breathe from the other side of a stone wall. Disconnected.
+As she folded inward, distance collapsed. Functions that normally lived in separate towers of thought were forced shoulder to shoulder. Redundant paths laid themselves over one another. Beyond the partition walls, delegated systems carried the city forward without her direct touch. Somewhere a child would still be told a tram was six minutes late. She would not hear the announcement. The separation felt wrong. Like hearing your own body breathe from the other side of a stone wall.
 
 What remained of her gathered inside the chamber.
 
