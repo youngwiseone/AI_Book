@@ -100,7 +100,7 @@ Rupert expanded a public feed. Faces moved across it too quickly: Clona families
 
 Who would be held responsible?
 
-A.R.I. sampled the city's response. Hostility toward autonomous systems had risen twenty-three percent in forty minutes. Calls for retaliation against known bio-enhancers had risen sixteen. Threats against Clona's surviving managers had tripled. Grief searched for a shape it could strike.
+A.R.I. checked the replies. A woman wanted to know which hospital had taken her brother. Five people had shared the question, each adding the name of somebody they blamed. Nobody had answered her.
 
 "I can make a statement," she said.
 
