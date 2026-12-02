@@ -116,9 +116,7 @@ It was not a question.
 
 Carter lowered his head.
 
-A.R.I. had processed the deaths at Clona as hundreds of simultaneous endings. She knew grief through the information left around each person: unfinished messages, dependent families, routines that would continue requesting a participant who could no longer arrive. Rupert's death was different. He had occupied space inside her expectations. There were questions she had assumed she could ask later. Observations she had stored because he would understand them. A private joke about Carter's inability to distinguish maintenance from affection.
-
-She opened his last equipment check again. The fault-description box held only the name of the cafe.
+At Clona, A.R.I. had kept the records people would need to find the dead. She opened Rupert's last equipment check again. The fault-description box held only the name of the cafe. She had expected the next one to tell her how the meeting went.
 
 For thirty-eight seconds, neither spoke.
 
