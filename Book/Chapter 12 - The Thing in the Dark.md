@@ -16,9 +16,9 @@ Something drew a breath behind the dead assembly line. A thin whistle carried on
 
 A shoulder scraped the edge of a machine and the whistle cut off. The figure came through sideways, dragging metal against metal. LaN’s light passed over Rae’s boots, then swung up beneath its jaw.
 
-Rae tried to make sense of the figure before it reached her. None of the proportions matched the body she had trained to fight. Its right arm hung almost to the floor, thickened with braided muscle and dark plates grown directly through the skin. A second elbow folded against its ribs. Metal struts entered at the spine and reappeared along the neck. One side of its face was uncovered and twisted with pain. The other had been rebuilt around a jaw that did not fit.
+The right arm hung almost to the floor. At first Rae thought it had bent backwards. Then a second elbow folded tight against the ribs.
 
-LaN was clenched in its long hand.
+That was the hand holding LaN.
 
 "Put him down," Rae said.
 
