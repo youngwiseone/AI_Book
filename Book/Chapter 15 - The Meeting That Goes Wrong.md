@@ -232,7 +232,9 @@ It was the same dead-man charge he had found inside the AI at Clona.
 
 "When?" Carter asked.
 
-Rupert stared at the map on his wrist. Gaps in recent memory resolved against government security logs. "The Hive. The additional screening after you left. They said the scan had found a corrupted identity token."
+Rupert closed the map and brought up the Hive's security log. His finger stopped on one line. He read it twice.
+
+"The Hive. The additional screening after you left. They said the scan had found a corrupted identity token."
 
 "And you let them operate on you?"
 
