@@ -4,7 +4,7 @@ The door in Blade's office shut behind them, taking the smell of whiskey with it
 
 Rae put her shoulder against the cloudy patch in the mirror and watched them slide past. Blade stood opposite her with his eyes on the doors. The lift jolted. A talon clicked against the seam of his trousers. Rae shifted her boots to make room for LaN.
 
-LaN had climbed down from Rae's shoulder to crouch on the floor between them, all four limbs spread for balance as the lift descended. At a glance he still looked like a mass-produced assistant unit in a clean white shell. But he did not move like one. His balance corrected too fluidly; his limbs flexed with tiny organic compensations no factory standard had ever managed. The pale map rotating across his display marked the underground facility in stacked rings of access zones, maintenance shafts, and restricted chambers.
+LaN had climbed down to the floor between them. At the next jolt he moved one foot a finger's width. The rest of him barely shifted. The plain white shell could have come off any shop shelf. Rae had never bought anything that knew how to catch itself like that. On his screen the facility turned in pale, stacked rings.
 
 "Estimated depth?" Rae asked.
 
