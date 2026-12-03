@@ -134,7 +134,7 @@ The pump restarted with a cough. Water filled the testing jug without the burst 
 
 They waited through three more cycles. Carter wrote TEMPORARY on the job sheet and underlined the date of his return visit.
 
-At the counter, the attendant put out two cups for the little morning observance. One went beneath the first warm tap; the other held the day's first tokens. Miri touched the sunburst with two wet fingers before coming back with the book.
+At the counter, the attendant set out two cups. One went beneath the first warm tap; the other held the day's first tokens. Miri dipped two fingers in the water and touched the sunburst. Then she brought the book back.
 
 Carter moved his tools off the dry end of the table so she could open it.
 
