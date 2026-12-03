@@ -138,7 +138,7 @@ LaN leaned towards the projection. "The camera angle does not show the other exi
 
 He marked it on his display.
 
-Seven years of A.R.I.'s oversight had made the city cleaner, safer, harder to manipulate by ordinary rumour and bureaucratic failure. That did not tell Rae who had closed this door. She waited until Blade moved his hand away from the playback controls.
+A.R.I.'s records had held up in court for seven years. Nothing Blade had shown her said who'd closed the shutter. Rae waited until he took his hand off the playback controls.
 
 "And you want me to do what?" she asked.
 
