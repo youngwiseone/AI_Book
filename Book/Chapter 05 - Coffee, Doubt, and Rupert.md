@@ -260,7 +260,7 @@ Rae did not move towards the door.
 
 "There's more than one."
 
-She brought two lines out of the suspended display and set them beside each other. Carter could read enough to see the repeated command and the different authority fields.
+She brought two lines out of the suspended display and set them beside each other. Carter could read enough to see A.R.I.'s release command first and a different authority on the line below.
 
 "This record carries two authority chains," she said. "We don't know what accepted the second one."
 
