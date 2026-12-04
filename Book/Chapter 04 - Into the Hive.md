@@ -48,15 +48,13 @@ Blade keyed a panel at the rail. "Most of the expansion planning is run by A.R.I
 
 Rae had pictured A.R.I. thinking inside a box, not redesigning the structure that allowed her to think bigger. She looked back at the workers trying to fit new computation around a water pipe they couldn't shut off.
 
-Blade tapped another control pad. A white transit pod slid from a hatch in the wall. Its canopy lifted.
+Blade tapped another control pad. A white, pill-shaped pod slid from a hatch in the wall. Its canopy lifted.
 
 "After you," Blade said.
 
 Rae ducked inside and took the nearest seat. LaN hopped to the bench beside her, tucking his limbs under himself with catlike efficiency. Blade followed them inside, and the canopy lowered over them with a soft airtight hush.
 
-As the pod accelerated, the facility began to move around them in a long white sweeping blur.
-
-They passed welders crouched beneath the new banks and crews hauling old computation housings away on skeletal carts. Two programmers ate from packets while arguing over a display. A cleaning drone waited for them to move their feet.
+The pod gathered speed alongside the scaffolds. Below them, two programmers ate from packets while arguing over a display. A cleaning drone waited for them to move their feet.
 
 "Most people imagine a single room when they think of A.R.I.," Blade said, drawing Rae's attention from the workers passing below. "A voice. A humanoid shell. A central chamber."
 
