@@ -8,7 +8,7 @@ Under the flowers lay the smell of decay.
 
 Not rubbish or sewage. Biology kept past the point when it wanted to stop. Rejection suppressants. Growth accelerants. Stabiliser vented through domestic filtration systems and disguised with citrus.
 
-LaN tightened his working limbs around Rae's shoulder.
+LaN shifted on Rae's shoulder. His repaired foot slipped on her coat. She held up her hand for him until he found his grip.
 
 "Your pulse is elevated."
 
