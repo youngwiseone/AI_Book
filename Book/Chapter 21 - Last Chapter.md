@@ -18,7 +18,7 @@ Tom Vale was trying to push a drawing pin into the noticeboard. He gave up and u
 
 He handed her the card. A.R.I. looked at it before fastening it to her chest.
 
-Tom had asked her to attend after receiving the statement the council had replaced. The invitation had said she could answer for herself. Rae had read that twice before passing it on.
+Rae had sent Tom A.R.I.'s original statement. His reply was an invitation for A.R.I. to come and answer for herself. Rae had read that twice before passing it on.
 
 Twenty people came. One brought a sleeping child and laid him across three chairs with a coat under his head. Another kept a work bag between his boots. Along the far wall, someone had pinned up the old freight notice, three appeal receipts and a sheet headed CLONA.
 
@@ -56,7 +56,7 @@ Tom straightened with the pin in his hand.
 
 He tapped the appeal receipts.
 
-A.R.I. had been watching the notice come down. Now she looked at the map.
+A.R.I. looked from the placard to the map.
 
 A red line ran between two rows of houses. Someone had pencilled times along it. Two, three, four in the morning. At the bend the paper had worn through.
 
