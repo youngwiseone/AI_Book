@@ -30,7 +30,7 @@ The council requested a meeting. In her public room, A.R.I. shaped an avatar in 
 
 Councillor Venn did not sit. He filled the space in front of her dais in an expensive coat that strained slightly at the buttons. Gold glinted at his fingers as he set his slate down. Its screen showed a row of unanswered calls.
 
-"Three families are waiting in my office. One of them was told her husband had reached a clinic. The clinic says he isn't there."
+"Three families are waiting in my office. One woman was told her husband had reached a clinic. The clinic says he isn't there."
 
 "I can check the transfer records."
 
@@ -86,9 +86,7 @@ Venn picked up his slate again. The man beside him had tightened his jaw at Cart
 
 "Of course."
 
-Nobody objected after that. Blade had framed the choice as optics, not opposition. A.R.I. could not tell what he expected to achieve within those terms.
-
-A.R.I. did not question him. The recommendation was strange enough to preserve for later analysis. She marked both names for closer observation if direct access became possible.
+Nobody objected after that. A.R.I. could not tell why Blade wanted their names on a review he had just agreed to let the council control. She marked both names for closer observation if direct access became possible.
 
 "Very well," A.R.I. said. "I will authorise them from my end."
 
