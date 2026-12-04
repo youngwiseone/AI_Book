@@ -42,7 +42,7 @@ He dragged himself out from under the vehicle and levered himself upright on ach
 
 A squat mechanical scrubber sat beside the washroom basin, built from a retired service motor, two brush heads, and a pedal switch welded out of scrap. He braced one boot on the pedal and let the brushes whir to life, rattling grease from his hands and forearms far faster than soap alone ever could. The bearings needed doing. He would get to them.
 
-Above the basin, the mirror had a crack in one corner and a thin strip of diagnostic lights he had installed to check skin tone for chemical exposure. Tonight they glowed a reassuring green. He leaned in closer, assessing the knot on his head and the oil streaked through his beard.
+Above the basin, the mirror had a crack in one corner and a thin strip of diagnostic lights he had installed to check skin tone for chemical exposure. Tonight they glowed a reassuring green. He leant in. The lump was a centimetre across, maybe, with a bit of red round it. There was more oil in his beard than he'd thought.
 
 "Still hurts though," he muttered to his reflection. He went through to the kitchen.
 
