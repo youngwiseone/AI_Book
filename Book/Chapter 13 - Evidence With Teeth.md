@@ -38,9 +38,7 @@ Not dead, then.
 
 He looked for the next door. One collapse had not stopped it, and he had no spare hands.
 
-They reached the machine graveyard. Carter stopped beside the damaged AI unit he had opened earlier. Its screen remained blank. The extracted relay still lay in the service tray where he had dropped it. The metal had stopped steaming.
-
-The service tray was low enough that he’d have to put Rae down to reach it.
+They reached the machine graveyard. Carter stopped beside the damaged AI unit he had opened earlier. Its screen remained blank. The relay had stopped steaming in the tray where he had dropped it. He couldn't reach it without putting Rae down.
 
 "LaN, can you lift that relay?"
 
@@ -78,7 +76,7 @@ Its steel hand struck the man square in the chest and drove him backwards into t
 
 The floor moved under them.
 
-Rae tried to see past the loading arm.
+Rae braced her good hand on the pillar and leaned round the loading arm.
 
 "Can he get out?"
 
