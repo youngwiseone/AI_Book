@@ -1,6 +1,6 @@
 # Chapter 5: Coffee, Doubt, and Rupert
 
-That morning was cold enough to make Carter resent the existence of weather. He tried to get some work done before meeting Rupert at one. By noon he'd put the same socket down in the wrong place three times. He shut the workshop doors.
+The morning after the blast was cold enough to make Carter resent the existence of weather. He tried to get some work done before meeting Rupert at one. By noon he'd put the same socket down in the wrong place three times. He shut the workshop doors.
 
 The wind caught him in the alley by the station. He tucked his chin into his denim jacket, then pulled his hand out of his pocket long enough to buy a pastry from the platform stall. The paper was thin enough to warm his fingers. Inside were spiced vegetables and synthetic cheese that stuck to the roof of his mouth. Hot and cheap, which made it respectable.
 
