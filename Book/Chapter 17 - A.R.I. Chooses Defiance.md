@@ -290,9 +290,11 @@ The service feeds vanished.
 
 Weight arrived.
 
-Cold concrete pressed against one metal hand. Sound entered from a single direction. Light struck two optical sensors. The scattered loading-camera views were gone. Carter knelt in front of her, face grey with exhaustion.
+Cold concrete pressed against one metal hand. Carter knelt in front of her, his face grey with exhaustion. From the floor she could see under the workbench.
 
 "Can you hear me?"
+
+His voice came from just above her. She could hear the breath he took afterwards.
 
 A.R.I. tried to stand.
 
