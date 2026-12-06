@@ -182,7 +182,7 @@ Rae remembered catching her heel on a seam in the training mat. Asher had stoppe
 
 Asher's face tightened. "I kept you out of the programme."
 
-"You promised it would end."
+"What about the others? When do they get to leave?"
 
 "The war did not end. It changed clothes."
 
