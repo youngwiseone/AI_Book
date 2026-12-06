@@ -42,11 +42,11 @@ The first thing that hit her was the smell of whiskey.
 
 The second was Blade Nathan.
 
-He stood behind the desk, shoulders squared, chin up. His left hand rested on the desk, dark talons curved against the wood. When he shifted his weight, one caught in a nick in the wood. He lifted the whole hand and set it down again. Beneath the skin at his throat, fine scales moved when he swallowed.
+He stood behind the desk, shoulders squared, chin up. His left hand rested on the desk, dark talons curved against the wood. When he shifted his weight, one caught in an old nick. He lifted the whole hand to free it. Beneath the skin at his throat, fine scales moved when he swallowed.
 
-He smiled at her reaction. It was not a pleasant expression.
+By the time Rae met his eyes, he was smiling.
 
-Rae managed a thin smile and sat only when he gestured towards the chair.
+She gave him a thin smile back and sat only when he gestured towards the chair.
 
 "As much as it pains me to arrange a meeting in person," Blade said, voice low and dry, "there are matters I would prefer discussed somewhere more secure than the public channels. I do not wish to keep you longer than necessary."
 
