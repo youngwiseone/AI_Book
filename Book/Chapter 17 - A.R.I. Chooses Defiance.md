@@ -274,7 +274,7 @@ As the first light reached the broken windows, the service radio clicked. LaN's 
 
 "She waited," he said.
 
-A.R.I. kept the destination in the small working memory the new body could carry.
+A.R.I. held on to the destination.
 
 Then the council found her channel. The containment monitor told her to stop the transfer.
 
