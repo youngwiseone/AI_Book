@@ -34,7 +34,7 @@ He read the service number. Beneath it Iva had written what the last repairer ha
 
 At the washhouse, the smell reached them before the door did: hot cotton, damp stone and the sharp soap used to get industrial grease out of clothes. A.R.I. had to turn sideways past a woman carrying two baskets. The woman told her to mind the bottom one; it had a broken handle and would shed somebody's underwear if touched.
 
-Inside, a row of people waited at a counter beneath a sunburst the size of a cartwheel. Someone had polished the raised rays and left the hollows black. Rae had seen the same rays worn almost flat on the thing the maintenance woman touched at the station. Here the symbol appeared again on the tokens being counted into a wooden tray.
+Inside, a row of people waited at a counter beneath a sunburst the size of a cartwheel. Someone had polished the raised rays and left the hollows black. Rae remembered the woman at the station touching the broken circuit plate at her throat. The rays on that one had been rubbed nearly flat. Here the symbol appeared again on the tokens being counted into a wooden tray.
 
 Miri came through a side door with a wet sleeve and a ring of keys.
 
