@@ -66,7 +66,7 @@ A chant rose from the western side of the square and hit the stone hard enough t
 
 "AI must die! AI must die! AI must die!"
 
-The matching grey-jacketed group had reached the base of the fountain. Their signs were not handmade, not hurriedly printed in grief or panic. They were uniform in dimension, colour, and slogan. Some still had the white bands round their handles from the printer. Rae asked LaN to note who was handing them out, then tucked him beneath her coat before the crowd could see his screen.
+The grey jackets had reached the base of the fountain. They raised identical signs, some with the printer's white bands still round the handles. Rae asked LaN to note who was handing them out, then tucked him beneath her coat before the crowd could see his screen.
 
 A younger woman near the mourning wall turned on the grey mass with such force Rae thought she might strike somebody.
 
@@ -162,7 +162,7 @@ For a moment the council seal held. Then A.R.I.'s face appeared beside it, soft-
 
 "Citizens of Clona and the greater central districts," the broadcast said, "a period of controlled transition is now in effect. Essential machine functions will continue under revised human supervision until further notice."
 
-The crowd reacted as if struck along different nerves at once. Cheers from the grey jackets. Boos from the systems workers. Sobs from somewhere near the wall. A bottle sailed out of the crowd and shattered against the edge of the fountain.
+The grey jackets cheered. The systems workers booed. Rae heard someone sob by the wall. A bottle sailed out of the crowd and shattered against the edge of the fountain.
 
 That was enough.
 
