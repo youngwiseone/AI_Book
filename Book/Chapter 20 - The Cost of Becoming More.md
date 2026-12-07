@@ -302,7 +302,7 @@ Rae met his anger. "I started the work because I thought it might help Asher. I 
 
 "She didn't ask me the first time," LaN said. "We have discussed it extensively."
 
-Rae felt the shame of that settle where it belonged. "I made the same mistake in miniature. I decided the benefit was obvious, so I treated permission as a detail."
+Rae took her hand off the casing. "I should've asked before I changed anything."
 
 A.R.I. came closer and lowered her gaze to LaN's screen. "Did you want the modification removed?"
 
