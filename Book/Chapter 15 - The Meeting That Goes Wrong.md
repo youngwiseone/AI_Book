@@ -52,7 +52,7 @@ Rupert let out a breath and sat back. His hand had been gripping the edge of the
 
 "Never said it was."
 
-"That man in the ward," Carter said. "Did you get hold of his wife?"
+"The man with Wren on his wristband," Carter said. "Did you get hold of his wife?"
 
 "Yes. They put him on the call."
 
