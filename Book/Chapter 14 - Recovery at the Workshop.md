@@ -152,7 +152,7 @@ Rae pushed away from him. "You don't understand. If Asher is behind Clona, every
 
 "No. Machines usually stop when parts fail."
 
-The cruelty of it silenced her. Carter heard it too. His face tightened.
+Rae said nothing. Carter's face tightened.
 
 "Sorry," he said.
 
