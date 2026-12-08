@@ -68,7 +68,7 @@ Carter still remembered him standing on a milk crate to reach the bench, both ha
 
 Chel had told Carter what Rupert was on the first day she brought him home: old artificial architecture inside a body built to pass unnoticed, recovered from technology nobody was meant to possess. Carter had looked at the frightened boy behind her and decided the useful questions could wait until after dinner. The answers never changed where Rupert slept or whose tools he was allowed to lose.
 
-He had hated the shop then too, or claimed to. Hated the smell, hated the grime, hated that Carter kept old bolts sorted in coffee tins with handwritten labels instead of something sleek and indexed and civilised. Yet he had kept turning up after school, then after work, then whenever life elsewhere had become too loud. Chel used to say Rupert complained the way other people prayed: often, dramatically, and in the hope that somebody competent would intervene.
+Rupert had hated the shop then too, or claimed to. Hated the smell, hated the grime, hated that Carter kept old bolts sorted in coffee tins with handwritten labels instead of something sleek and indexed and civilised. Yet he had kept turning up after school, then after work, then whenever life elsewhere had become too loud. Chel used to say Rupert complained the way other people prayed: often, dramatically, and in the hope that somebody competent would intervene.
 
 Carter dropped into his chair with his mug and set another in front of Rupert.
 
@@ -186,13 +186,13 @@ Rupert lowered the biscuit again.
 
 Carter took a long drink from his mug. Rupert sat back, shaking his head.
 
-Outside, a freight tram rumbled past at the end of the lane, shaking the window just enough to stir the spoons hanging on the magnetic strip. Somewhere farther off, one of the night-market vendors was still calling the last of their stock through a cheap speaker. The city never really slept. It only changed shifts.
+Outside, a freight tram rumbled past at the end of the lane, shaking the window just enough to stir the spoons hanging on the magnetic strip. Somewhere farther off, one of the night-market vendors was still calling the last of their stock through a cheap speaker.
 
 Carter listened to Rupert talk. Chel used to come in late, take half his biscuit and ask what Rupert had broken this time. She would have liked the business with the slug.
 
 Rupert reached for another biscuit. Carter pushed the tin closer.
 
-When Rupert finally stood to leave, he shrugged back into his jacket and glanced once, briefly, toward Chel's chair before looking away.
+When Rupert finally stood to leave, he glanced at Chel's chair before looking away.
 
 "Thank you for having me," he said. "And for agreeing to help."
 
