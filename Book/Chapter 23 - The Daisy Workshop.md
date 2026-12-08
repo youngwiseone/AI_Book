@@ -44,7 +44,7 @@ A.R.I. set down the wheel she was fitting. “Check the bridge numbers first. So
 
 Rae drew a line beneath the inventory. She wrote down what could go to the clinics and what had to stay with the investigator until they could check. The patient names would stay sealed. She left space on the sheet for the reason beside every page they held back.
 
-Blade read it before signing. He put his receipt in a glove and took them both.
+Blade read her additions before signing. He put his receipt in a glove and took them both.
 
 Beside the appointment book lay the public Clona finding. It cleared A.R.I. of causing the blast. The city had kept the smaller intelligences running the services she once held together. Her name was still on the finding, and on the orders she had actually given, but it no longer appeared in the approval box at the bottom of every form. Here it was on the freight drone's tag, beside a drawing of the washer its wheel needed.
 
