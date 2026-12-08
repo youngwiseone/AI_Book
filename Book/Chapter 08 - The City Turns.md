@@ -154,8 +154,6 @@ LaN's optics narrowed. "Additional note: the grey-jacket group entered the squar
 
 "Organised," Rae said.
 
-"Deliberately so."
-
 The public screens changed again.
 
 For a moment the council seal held. Then A.R.I.'s face appeared beside it, soft-lit and composed, the exact likeness Rae had seen down in the Hive and already mistrusted here.
