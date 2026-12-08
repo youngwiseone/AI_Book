@@ -118,7 +118,7 @@ Iva waited until they could hear her.
 
 A.R.I. moved nearer the map. She kept her hand clear of the paper.
 
-"The alternative route in my last model assumed that gate was staffed. If it isn't, changing the route notice won't move the trucks."
+"I assumed the gate was staffed when I modelled the other route. Changing the route notice won't move the trucks."
 
 "Can you open it?" the woman by the door asked.
 
