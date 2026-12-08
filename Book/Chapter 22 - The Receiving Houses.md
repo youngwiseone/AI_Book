@@ -578,7 +578,7 @@ Rae took the amended notice. Havel would put her name to the biological finding;
 
 Rae had come to look at a pump. She folded the notice carefully enough that Miri's number stayed on the outside.
 
-Outside, A.R.I. waited beside the repaired washhouse trolley while Carter tightened its loose wheel. He had found the wobble while carrying the folder and had complained about it on every visit.
+Outside, A.R.I. waited beside the washhouse trolley while Carter tightened its loose wheel. He had found the wobble while carrying the folder and had complained about it on every visit.
 
 Rae sat on the low wall next to her.
 
