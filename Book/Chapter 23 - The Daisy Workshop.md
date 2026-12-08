@@ -30,6 +30,8 @@ Rae found him a small mirror. He tilted it until he could see the underside of h
 
 He asked for a dry brush. She held the mirror while he got the flour out.
 
+Rae picked up the child's knee joint. She'd fitted it at the start of the school term. The old one had stuck whenever the child tried to kneel. The return tag read: *Buckle only, please. I can sit on the mat with this one.*
+
 Someone had put a wet copper washer on the top copy of the reconstruction finding. Rae lifted the washer and set it in a dish. The paper underneath had taken a little ring of green. She blotted the page with her sleeve and set it beside the appointment book. Havel's review of the growth records was clipped behind it. Miri's visiting notice lay on top. She had underlined the first line: *The morning wash comes first.* Visitors could see the drawings without going down the stairs.
 
 Blade arrived at midday. He no longer wore a government coat; Rae hadn't seen him in one since he gave evidence. He folded his gloves over the handle of the case he carried and set both on her bench.
