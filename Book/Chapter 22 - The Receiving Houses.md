@@ -622,7 +622,7 @@ Rae watched him straighten with one hand against his back. She knew which conver
 
 From the doorway, Miri asked if the trolley was finished. Carter pushed it towards her. She loaded the first basket before he had quite let go of the handle.
 
-On the way home, Rae stopped at the transport office with Tom's appeal receipts. The clerk told her to try the depot. Rae laid Iva's signed account beside the receipts. The depot had already sent them here. By the time she left, the clerk had stamped both copies and written the name of the office that could book the meeting on hers.
+On the way home, Rae stopped at the transport office with Tom's appeal receipts. The clerk told her to try the depot. Rae laid Iva's signed account beside the receipts. The depot had already sent them here. The clerk stamped Iva's account and handed Rae a copy. Beside the stamp, in blue ink, was the name of the office that could book the meeting.
 
 Carter went on ahead with A.R.I. At the workshop, he put the photographs of the lower installation in an empty parts drawer. He labelled it with the washhouse address, not the name of a discovery.
 
