@@ -110,9 +110,7 @@ Rupert unfolded the bottom edge. Two entries carried the same review number. The
 
 "That doesn't mean they didn't do it."
 
-"No."
-
-"I asked for the supporting work," Rupert said. "Not a repeat of the verdict."
+"No," Rupert said. "I asked for the supporting work. Not a repeat of the verdict."
 
 The reverse carried a request history. Carter read the dates. The first was from Rupert's first year in government service. There were long gaps, then several entries close together. Most ended with the name of another office.
 
@@ -136,7 +134,7 @@ Carter turned the sheet over again. All those dates, and two lines that did not 
 
 "You think they killed her."
 
-Rupert watched the passing window for a moment.
+Rupert looked out the window before he answered.
 
 "I went looking for proof that they had. I haven't found it. This could be work they lost. It could be a decision nobody wanted to defend. It isn't proof of murder."
 
