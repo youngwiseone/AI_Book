@@ -1,6 +1,6 @@
 # Chapter 1: A.R.I. Receives the Fault
 
-A.R.I. sat in her vast control room, monitoring the city through thousands of different digital senses. A camera lens capturing the grimy narrow alley between 5th and 6th. A mic picking up an absent-minded conversation between two potentially corrupt businessmen. Traffic density over the eastern bridges. Water purity in District Six. Air filtration loads in the underground labour tunnels. A birth in the western clinics. Two kitchen fires prevented before they formed. A system scan highlighting a failure in one of the men's toilets in the building (notifying the plumber now).
+From her control room, A.R.I. could hear two men talking in the narrow alley between Fifth and Sixth. Traffic thickened over the eastern bridges. In the labour tunnels, the air filters were holding. A clinic in the west logged a birth. She cut power to two unattended stoves and sent the plumber a fault from the men's toilets.
 
 At the northern clinic, two people from Clona were waiting in the back of an ambulance. A.R.I. had sent it round to the service lane because the plan showed a ramp. On camera, a delivery van was squeezing between the clinic wall and a row of rubbish bins. The ambulance pulled in behind it. The route calculation marked it arrived. Its rear doors stayed shut.
 
