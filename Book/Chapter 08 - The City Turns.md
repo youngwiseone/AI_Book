@@ -158,7 +158,7 @@ The public screens changed again.
 
 For a moment the council seal held. Then A.R.I.'s face appeared beside it, soft-lit and composed, the exact likeness Rae had seen down in the Hive and already mistrusted here.
 
-"Citizens of Clona and the greater central districts," the broadcast said, "a period of controlled transition is now in effect. Essential machine functions will continue under revised human supervision until further notice."
+"Citizens of Clona and the greater central districts," the broadcast said, "I recommend returning civic decisions to human hands. Essential services will continue during the transition."
 
 The grey jackets cheered. The systems workers booed. Rae heard someone sob by the wall. A bottle sailed out of the crowd and shattered against the edge of the fountain.
 
