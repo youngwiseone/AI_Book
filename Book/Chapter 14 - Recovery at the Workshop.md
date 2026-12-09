@@ -166,7 +166,7 @@ They made the plan properly. Carter would take the relay to Rupert that evening.
 
 She sat through the next breath before answering. "First light. No later."
 
-Carter didn't like it. He brought the chair closer anyway.
+Carter didn't like it. He slid her mug back within reach.
 
 "You trust Rupert?" Rae asked.
 
