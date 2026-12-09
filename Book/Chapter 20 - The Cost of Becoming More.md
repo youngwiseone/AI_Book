@@ -272,9 +272,7 @@ Carter sat beside Rupert again. "Doesn't bring them back."
 
 "No," A.R.I. said.
 
-Silence settled again.
-
-Rae sat again. LaN climbed back into her lap, and she adjusted his inner casing. Beneath the ordinary assistant hardware lay tissue-threaded components grown according to methods she had learned from Asher and then spent years pretending she had rejected completely.
+Rae sat. LaN climbed back into her lap and held the panel clear while she worked. Beneath the ordinary assistant hardware lay tissue-threaded components grown according to methods she had learned from Asher and then spent years pretending she had rejected completely.
 
 A.R.I.'s gaze lowered to the open shell.
 
