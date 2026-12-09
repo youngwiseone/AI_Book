@@ -6,7 +6,7 @@ The wind caught him in the alley by the station. He tucked his chin into his den
 
 He was still trying to get the cheese off with his tongue when A.R.I.'s voice told the platform the eastbound train was two minutes away. _Please stand behind the line._ The old line was nearly worn away; the new one had been painted a step back. Carter put his boots behind the fresh paint and checked the board anyway. Two minutes.
 
-Rupert was already waiting at the other end of the concourse, beside a café cart in a charcoal coat and polished shoes that had no business being near train grime. He held two takeaway cups in one hand and a paper bag in the other, waving as if they were meeting for leisure instead of a catastrophe.
+Rupert was already waiting at the other end of the concourse, beside a café cart in a charcoal coat and polished shoes that had no business being near train grime. He held two takeaway cups in one hand and waved the paper bag so hard Carter thought the pastries might fly out.
 
 "You are much earlier than expected," Rupert said when Carter reached him. "I had budgeted at least twelve extra minutes for stubbornness."
 
