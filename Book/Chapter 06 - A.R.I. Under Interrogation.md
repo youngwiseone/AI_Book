@@ -1,6 +1,6 @@
 # Chapter 6: The Shape of Blame
 
-Carter's finger was still at the edge of the pressure trace when A.R.I. checked the council circuit again. No connection. She enlarged the trace until he could see where it had started drawing a straight line.
+Carter's finger hovered over the part of the pressure trace that didn't shake. A.R.I. checked the council circuit again. No connection.
 
 A.R.I. had been questioned by humans every day since she first spoke.
 
