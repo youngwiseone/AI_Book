@@ -288,6 +288,8 @@ Rae showed her a photograph of the shell. Eda put her glasses on, looked at it, 
 
 "Find someone who knows what that is. You can come back. The book stays here."
 
+Eda copied the entry onto a slip, leaving out the carer's name, and handed it to Rae.
+
 ***
 
 Doctor Havel worked in tissue reconstruction at the northern clinic. Rae had asked for her name while having her ribs checked. She paid for a review instead of replacing her torn coat, and brought Havel to the washhouse with the copied receiving reference.
