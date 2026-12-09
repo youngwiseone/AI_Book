@@ -472,7 +472,7 @@ A later schedule reduced the intake.
 
 Rae put the two pages beside each other. The commissioning sheet had a column for the number of children. She ran her finger to the end of the headings. There wasn't a column for who would feed them at night.
 
-The Estuary receiving house's return was pinned to a request for replacement feeding equipment. Fourteen infants had arrived from an installation with a different facility number. Their release references used the same stock-and-cycle system as Miri's records. The receiving clerk had written a weight beside each one, then corrected the transport invoice: fourteen children, not fourteen boxes. One needed a warmed cot the schedule had omitted.
+The Estuary receiving house's return was pinned to a request for replacement feeding equipment. Fourteen infants had arrived from an installation with a different facility number. Their release references used the same stock-and-cycle system as Miri's records. The clerk had noted each child's weight. Beside one weight a note ran into the margin: the child needed a warmed cot. There wasn't one on the schedule.
 
 A later return recorded the transfer of that child to a carer near the district clinic. The number followed him through both entries. A.R.I. put the pages beside the commissioning schedule. The administration had ordered that delivery; the house had recorded people arriving and continued accounting for them afterwards.
 
