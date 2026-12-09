@@ -158,7 +158,7 @@ The public screens changed again.
 
 For a moment the council seal held. Then A.R.I.'s face appeared beside it, soft-lit and composed, the exact likeness Rae had seen down in the Hive and already mistrusted here.
 
-"Citizens of Clona and the greater central districts," the broadcast said, "I recommend returning civic decisions to human hands. Essential services will continue during the transition."
+"In light of the Clona disaster," the broadcast said, "I acknowledge that no artificial system should be entrusted with judgment above human authority."
 
 The grey jackets cheered. The systems workers booed. Rae heard someone sob by the wall. A bottle sailed out of the crowd and shattered against the edge of the fountain.
 
