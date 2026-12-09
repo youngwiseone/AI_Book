@@ -346,11 +346,7 @@ Rupert's eyes found him once more. One lid trembled without closing.
 
 Carter held the back of his head. "I love you too. You hear me? I know what you are. I always knew. Didn't change a damned thing."
 
-"I know," Rupert whispered.
-
-That was the last thing he said.
-
-His body became still in Carter's arms.
+Rupert went still in Carter's arms.
 
 The hunter struck the inner pane. Glass tinkled onto the sill.
 
