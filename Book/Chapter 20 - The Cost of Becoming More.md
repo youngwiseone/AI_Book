@@ -332,7 +332,7 @@ A.R.I. looked at her own mismatched hands. "I would like to assist. My current b
 
 "You want enhancements?"
 
-"I want choices regarding my body. I believe that is the distinction this week has made expensive."
+"I want to know why my ankle turns. I'd like to be the one who takes it apart."
 
 Carter sat again beside Rupert.
 
