@@ -338,5 +338,5 @@ Carter was still looking at the pressure traces. One climbed in a smooth line wh
 
 "That gauge. Can you bring it closer?"
 
-A.R.I. enlarged the trace. Somewhere else in the building, people were preparing to take this room away from her. For the moment, it still worked.
+A.R.I. enlarged the trace until the line ran the length of Chel's desk.
 
