@@ -1,6 +1,6 @@
 # Chapter 16: Rupert's Garden
 
-Years before Clona, Rupert sat in the farthest corner of Carter's garden and tried to decide whether being loved as an exception was the same as being loved.
+Years before Clona, Rupert sat in the farthest corner of Carter's garden.
 
 The workshop doors stood open behind him. Metal rang under Carter's hammer. Every few minutes came a muttered insult directed at an engine, a tool, the weather, or some broader failure of civilisation.
 
