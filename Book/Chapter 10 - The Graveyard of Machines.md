@@ -242,15 +242,9 @@ Dust fell from the ceiling. Metal crashed somewhere beyond the pillars.
 
 Carter reached for the relay. A second impact made the service tray jump against its stops. The noise had come from the south hall, on Rae's side of the shaft. He took the lamp and left the relay where it was.
 
-The lower passage behind him collapsed.
+He got Rae on the communicator. She wanted to meet at the shaft. Carter swung his lamp towards the lower passage. The beam stopped at a fresh slope of rubble.
 
-He pressed the communicator.
-
-"Found something. You need to see it."
-
-Rae answered through a wash of static. "Same. Meet at the lift shaft."
-
-"Can't. Lower passage collapsed after I came through. I'll take the western route."
+"I'll take the western route."
 
 "Carter, we're not alone in here."
 
