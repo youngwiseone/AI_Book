@@ -174,7 +174,7 @@ Blade's jaw tightened. He opened a new field beside the case number and entered 
 
 He turned the screen so she could read it. The request included his office. Its status was pending.
 
-LaN saved the reference beside the frame number.
+LaN filed a copy of the pending request beside the shutter footage reference.
 
 Rae sat back. "Now I'll talk to A.R.I."
 
@@ -183,5 +183,3 @@ Blade pushed the drawer shut with his hip. Across the room he keyed open what Ra
 A lift waited on the other side. Its mirror had a cloudy patch at shoulder height.
 
 "Come along, then."
-
-LaN made his own copy of the pending request as they stepped in.
