@@ -142,13 +142,13 @@ Then Rae saw one slogan again and felt the old cold line of it under her ribs.
 
 The sign was being held by a clean-shaven man in a civic volunteer vest, the kind of face bureaucracies preferred because it looked harmless from ten metres away. Behind him stood two women with `Human Hands Back on the Grid` signs. The man lowered his sign to let the two women pass, then raised it beside theirs.
 
-Blade's office came back to her for a moment. The syringe. The scales at his throat. The endless soft language that always surrounded engineered bodies until the bill came due in pain.
+Rae thought of Blade's talon catching in the desk. He'd had to lift his whole hand to free it. Then he'd reached for the syringe.
 
-Rae touched the scar above her lip with the back of one finger and dropped her hand before Carter could notice.
+She touched the scar above her lip with the back of one finger and dropped her hand before Carter could notice.
 
 "You know that slogan crowd?" he asked, reading her face anyway.
 
-"I know the type. They always say `human` when they mean approved influence. No way they will allow just any person to be in charge."
+"I'd ask them if Blade's hands count."
 
 LaN's optics narrowed. "Additional note: the grey-jacket group entered the square from three different access points at almost the same time."
 
