@@ -50,7 +50,7 @@ Blade read her additions before signing. He put his receipt in a glove and took 
 
 Beside the appointment book lay the public Clona finding. It cleared A.R.I. of causing the blast. The city had kept the smaller intelligences running the services she once held together. Her name was still on the finding, and on the orders she had actually given, but it no longer appeared in the approval box at the bottom of every form. Here it was on the freight drone's tag, beside a drawing of the washer its wheel needed.
 
-Rae carried the archive to the locked cabinet. Asher's name was printed down one side of the seal. She held it with her palm under the case, waiting for Carter to slide his toolbox away from the cabinet door. She remembered the weight of Asher's hand when it went slack in hers. They had let the soldiers go. She could remember that without forgetting what they'd done to them.
+Rae carried the archive to the locked cabinet. Asher's name was printed down one side of the seal. She held it with her palm under the case, waiting for Carter to slide his toolbox away from the cabinet door. She remembered the weight of their hand when it went slack in hers. Asher had let the soldiers go. She could remember that without forgetting what they'd done to them.
 
 She put the case on the shelf and turned the key.
 
