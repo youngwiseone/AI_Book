@@ -162,7 +162,7 @@ Rae circled the projection slowly, arms folded.
 
 That, at least, was better than confidence.
 
-Rae had dealt with too many experts who loved certainty because it made failure easier to outsource. That was why some of her best work had come from cases everyone else had abandoned. A poisoned transit hub whose maintenance logs had been rewritten to blame a dead cleaner. A smuggling ring that used enhancement clinics as cover until LaN found the heat irregularities behind a sealed wall and Rae found the bodies beneath it. Problems that stayed impossible only if you believed the first elegant explanation.
+At the poisoned transit hub, the maintenance logs had blamed a dead cleaner. Someone had gone to the trouble of rewriting them.
 
 She leaned toward one of the scrolling command chains. "Show me the release sequence."
 
