@@ -30,9 +30,9 @@ She held out her arm. He climbed onto her shoulder, adjusted his grip and thanke
 
 The receptionist looked up from a call as they passed. Rae gave her a small wave; the woman returned it with two fingers still holding her pen. LaN flashed their credentials, and the inner doors opened onto a long hallway that lit itself segment by segment as they walked.
 
-The walls were lined with framed photographs, donation plaques, polished certificates, and propaganda posters stamped with the slogan: `Pursuing quality with a human touch.`
+Under a poster that read `Pursuing quality with a human touch` hung a photograph of a ward reopening. The brass strip named the people holding the scissors. At the edge of the photograph, a nurse was steadying a patient's drip stand.
 
-Rae disliked that line on principle. LaN tucked his limbs in to let her straighten the shoulder of her coat. There was a great deal of work in those joints and about four seconds in the name she'd given him.
+LaN tucked his limbs in to let Rae straighten the shoulder of her coat. There was a great deal of work in those joints and about four seconds in the name she'd given him.
 
 On this side of the doors there was dark wood on the walls and nothing in the ceiling sounded like a fan with a bad bearing. At the end of the corridor, a bright gold `1` had been fixed to a heavy office door. It hadn't quite covered the holes from the last number.
 
