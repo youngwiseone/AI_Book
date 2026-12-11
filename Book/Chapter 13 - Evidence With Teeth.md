@@ -62,7 +62,7 @@ Carter looked over the ruined machines. Most were too damaged to move. The loadi
 
 The door burst open.
 
-The creature forced itself through, shoulders scraping both sides. Concrete dust covered its plated body. One arm hung broken. The human eye found Rae and filled with fresh terror.
+The creature wedged itself in the opening, shoulders scraping both sides. Concrete dust covered its plated body. One arm hung broken. The human eye found Rae and filled with fresh terror.
 
 "He's being controlled," Rae said.
 
