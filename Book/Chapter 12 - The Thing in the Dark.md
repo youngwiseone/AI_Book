@@ -96,7 +96,7 @@ He had gone over the assembly line instead of around it.
 
 Rae backed toward the outer wall. Her right arm would not lift properly. The taser was gone. One small blade remained in her boot, useless against the plated chest but perhaps enough for the implant seam if she could get behind it.
 
-The man advanced. His movements stuttered now as LaN continued attacking the signal. His reaching hand stopped short of her, trembling. Then it came on again.
+The man advanced. Behind him, LaN was in the air again, one damaged limb scraping the floor. The reaching hand stopped short of Rae, trembling. Then it came on again.
 
 Rae drew the knife from her boot and shifted it in her good hand. The exposed side of his throat was closer than the implant. Asher had taught her that strike as well.
 
