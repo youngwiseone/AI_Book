@@ -24,7 +24,7 @@ He chalked PRESSURE LIVE across the panel and moved round the arm. Whoever had d
 
 The first emergency unit had no command receiver. Soot covered the rest of the panel, but the scratches around its empty screw holes were bright.
 
-The second had been burned so thoroughly that the chassis came apart under his screwdriver. The third still held its original systems, but an unfamiliar bridge had been fitted around them: a thin ring of dark metal threaded with pale living tissue.
+The second had been burned so thoroughly that the chassis came apart under his screwdriver. The third still had a command receiver. Beside it was an unfamiliar bridge: a thin ring of dark metal threaded with pale living tissue.
 
 "There you are," Carter said.
 
