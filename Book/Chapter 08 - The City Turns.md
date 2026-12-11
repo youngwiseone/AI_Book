@@ -130,7 +130,7 @@ Rae held out her hand for the paper. He did not let go of it.
 
 "Then you can copy it. I need the original."
 
-LaN took an image. On the reverse was a residents' contact number and a name: Tom Vale. The older man refolded the notice before the rain could reach the inside.
+Rae parted her coat just enough for LaN's lens. The man held the notice steady, then turned it over. On the back was a residents' contact number and a name: Tom Vale. He folded the notice shut before the rain could reach the writing.
 
 "If you find out, tell us," he said. "Not just the people who've already picked a side."
 
