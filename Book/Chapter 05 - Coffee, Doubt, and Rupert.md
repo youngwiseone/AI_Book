@@ -272,9 +272,9 @@ Rupert came up beside him. Carter moved over without looking away from the displ
 
 "We'll need site access," Rae said.
 
-Before A.R.I. could answer, the chamber doors opened again.
+Before A.R.I. could answer, shoes struck the stone beyond the arch.
 
-Two council aides entered in dark formal coats, followed by a security officer whose expression suggested he would have preferred to escort a bomb. The lead aide did not look at Carter or Rae at all. He addressed only A.R.I.
+Two council aides came in wearing dark formal coats, followed by a security officer whose expression suggested he would have preferred to escort a bomb. The lead aide did not look at Carter or Rae at all. He addressed only A.R.I.
 
 "A.R.I., a hearing has been convened," he said. "You will attend as soon as the secured council circuit is ready."
 
@@ -312,7 +312,7 @@ The aides left with the security officer. A.R.I. remained beside the desk, one h
 
 He looked at the projections instead.
 
-Blade waited until the doors sealed behind them before moving. Then he crossed the chamber in three quick strides and lowered his voice.
+Blade watched the arch until their footsteps faded. Then he crossed the chamber in three quick strides and lowered his voice.
 
 "I can give you service access to Clona," he said.
 
