@@ -216,9 +216,7 @@ Rupert looked toward the glass.
 
 Carter pulled the diagnostic lead free and shut the box. "How? This thing's shielded. Radio's direct band."
 
-Rupert scanned the room, then himself. His hand stopped at the base of his neck.
-
-There, beneath the collar, something answered the relay's pulse.
+Rupert looked down at the scan still open on his wrist. "When we woke the relay, something answered." He ran a hand up the back of his neck. His fingers stopped at the collar.
 
 "No," he said.
 
