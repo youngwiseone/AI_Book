@@ -214,7 +214,7 @@ Rupert looked toward the glass.
 
 "They found us."
 
-Carter closed the evidence box. "How? This thing's shielded. Radio's direct band."
+Carter pulled the diagnostic lead free and shut the box. "How? This thing's shielded. Radio's direct band."
 
 Rupert scanned the room, then himself. His hand stopped at the base of his neck.
 
