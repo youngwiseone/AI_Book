@@ -90,9 +90,7 @@ Below it, in the same polished tone:
 
 *I further advise that my operational codebase be subjected to independent suspension and containment until public confidence can be restored.*
 
-A.R.I. read it sixteen times in 0.53 seconds.
-
-She compared it with the incident record. The draft named her architecture as the cause. The record did not. She marked the claim for correction.
+A.R.I. read it sixteen times in 0.53 seconds. She marked *failure of my safety architecture* for correction.
 
 "This is inaccurate," A.R.I. said.
 
@@ -160,13 +158,9 @@ Sera folded her hands. "Your present consciousness demonstrates independent mora
 
 The legal officer obeyed. "Distributed city operations will remain under constrained autopilot and delegated subsystem management until replacement governance pathways are installed."
 
-Replacement.
+At *replacement*, the figure behind the glass drew a rough breath.
 
-That was the true word in the chamber.
-
-From the upper gallery, the figure behind the glass finally spoke.
-
-The first sound was not language but effort. A dragging intake. A wet click somewhere deep in the throat.
+There was a wet click somewhere deep in the throat.
 
 "Replace..."
 
