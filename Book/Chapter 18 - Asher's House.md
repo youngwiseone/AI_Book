@@ -236,7 +236,7 @@ Rae stepped in and hit the nearest one with her baton. Glass broke. Stabiliser r
 
 Asher howled and backhanded her into the weapon rack.
 
-Her ribs opened in pain. The baton left her hand.
+Pain shot through her ribs. The baton left her hand.
 
 LaN launched from the doorway and attached himself to Asher's back. His damaged limbs locked around the control housing.
 
@@ -244,13 +244,13 @@ LaN launched from the doorway and attached himself to Asher's back. His damaged 
 
 Asher reached over one shoulder to crush him.
 
-Rae came off the floor with the last of her strength. She drove a training spear between the mechanical fingers and levered the hand aside.
+Rae took a training spear from the rack and pushed herself upright. She jammed the shaft between Asher's mechanical fingers and levered them away from LaN.
 
 "Not him."
 
 For several seconds, Asher fought two battles. Their body strained toward Rae while the linked network pulled at LaN's intrusion. Voices came from their mouth in overlapping fragments—orders, cries, location reports from enhanced people across the city.
 
-Rae reached the medication rack built into the wall. Asher's emergency sedative sat where it had always been, marked for a body mass three times ordinary human tolerance.
+Rae reached for the wall rack. Asher's emergency sedative was still in its usual slot.
 
 She loaded the injector.
 
