@@ -176,7 +176,7 @@ The restraint's control and the older support unit were linked now. Whether they
 
 Beside the frame stood a paper cup. Two thumb-shaped dents had been pressed into its sides to make a grip. A drinking tube lay in the bottom.
 
-Rae turned the cup with her light. No name. Just a brown ring where the last of the drink had dried.
+Rae swept her light over the cup. No name. Just a brown ring where the last of the drink had dried.
 
 "Get that as well," she said.
 
