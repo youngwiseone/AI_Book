@@ -140,7 +140,7 @@ Carter jerked his head toward the sound. "Crowd?"
 
 For a moment neither spoke.
 
-Carter turned the communicator over once in his hand and slipped it into his jacket pocket. "You coming with us?"
+Carter folded the aerial, easing it past the snag, and slipped the radios into separate pockets. "You coming with us?"
 
 Rupert's answer was too slow.
 
