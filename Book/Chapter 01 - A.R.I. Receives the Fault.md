@@ -100,5 +100,3 @@ Blade was still beside the dais, entering the two names into the assignment. He 
 
 A.R.I. listened to the officials' steps going hollow in the passage. The birds fell quiet right on time. She could still hear the water. The clinic had not called back.
 
-A.R.I. stored the meeting in her database, then reopened the names Blade had given her.
-
