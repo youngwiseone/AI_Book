@@ -8,7 +8,7 @@ Asher's gaze dropped to the welds across her chest. One ran over the memory hous
 
 Their body lay motionless beneath the sedative. Their mind did not. The enhancement network filled the house with signals, moving through walls and buried relays in a rhythm A.R.I. could now perceive only when LaN exposed it to her local sensors.
 
-Carter knelt beside Rae. "You look terrible."
+Carter knelt beside Rae and picked a splinter from her hair. "You look terrible."
 
 "Rupert?" she asked.
 
