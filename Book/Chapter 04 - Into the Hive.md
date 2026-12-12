@@ -174,13 +174,13 @@ LaN made a small alert tone. "Cross-reference discrepancy."
 
 Rae looked at him. "Speak plainly."
 
-LaN's display brightened. "One control sequence bears two timestamps."
+LaN angled his screen towards her. "Same sequence. Two authorities."
 
-Rae turned back to the projection. "Say that again."
+"How far apart?" Rae asked.
 
-A.R.I. was silent just long enough for the room's artificial stream to feel louder.
+For a moment there was only the sound of the stream.
 
-"My release command is recorded first," she said at last. "Six-tenths of a second later, the sequence is recorded under a different authority chain."
+"Six-tenths of a second," A.R.I. said. "My release command came first."
 
 Blade pushed away from the wall. "That's not possible."
 
