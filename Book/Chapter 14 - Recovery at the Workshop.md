@@ -10,7 +10,7 @@ Rae woke to the sound of Carter swearing at LaN.
 
 "It had been walking in circles."
 
-Rae opened her eyes. The workshop came into focus slowly: lamps hung from patched beams, tools arranged according to a logic only Carter understood, rain silvering the high windows. She lay on a narrow bed beside the office wearing a shirt large enough to contain a smaller person alongside her.
+Rae opened her eyes. The workshop came into focus slowly: lamps hung from patched beams, tools arranged according to a logic only Carter understood, rain silvering the high windows. She lay on a narrow bed beside the office wearing a shirt large enough to contain a smaller person alongside her. Machine oil had left a crescent on one cuff.
 
 Bandages tightened around her ribs when she breathed.
 
