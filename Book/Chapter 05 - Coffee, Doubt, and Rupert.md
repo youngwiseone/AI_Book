@@ -278,8 +278,6 @@ Two council aides came in wearing dark formal coats, followed by a security offi
 
 "A.R.I., a hearing has been convened," he said. "You will attend as soon as the secured council circuit is ready."
 
-Even Carter could feel the shift in the room.
-
 A.R.I. went still. "This hearing was not entered into my schedule."
 
 "It has been authorised at council priority."
