@@ -176,8 +176,6 @@ The house groaned around the shift in weight.
 
 Rae remembered catching her heel on a seam in the training mat. Asher had stopped the lesson to check her wrist. When she asked for arms like theirs, they were still holding it.
 
-*I chose this path so you wouldn't have to.*
-
 "You promised me," she said.
 
 Asher's face tightened. "I kept you out of the programme."
