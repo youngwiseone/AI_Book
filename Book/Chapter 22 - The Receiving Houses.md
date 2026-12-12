@@ -438,7 +438,7 @@ The instruction classified the programme as restoration following the cessation 
 
 Rae read the population note beneath it.
 
-The programme was intended to establish viable unmodified human populations alongside the altered survivors. It was not a description of repair to injured adults. The original entrants were listed as stock, the children leaving as people requiring placement.
+The programme was intended to establish viable unmodified human populations alongside the altered survivors. It was not a description of repair to injured adults. The stock list counted batches of cells. The placement schedule counted children who needed somewhere to live.
 
 Carter pushed his chair back. The legs scraped the floor.
 
