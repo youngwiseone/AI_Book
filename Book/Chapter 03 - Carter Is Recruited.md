@@ -50,9 +50,9 @@ The kitchen was hardly bigger than a decent storage cage, but it did the job. On
 
 Above the bench, a row of salvaged magnetic strips held cutlery, spare screws, and one small socket wrench nobody had bothered to move back to the garage. The kitchen window looked onto the yard, where half-repaired chassis sat beneath patched tarps and rainwater gathered in old tyre rims. A service drone missing one arm slumped beside the fence waiting for parts, looking so dejected in the darkness that Carter had once threatened to paint a smile on it just to stop the thing lowering the mood.
 
-While the kettle heated, he peered out the window to judge how long he had been asleep. It had been daylight when he started the repair. Now the yard outside was black.
+It had been daylight when he'd started on the brake line. Now Carter could see the kettle's red light reflected in the kitchen window.
 
-Then a face appeared against the glass, grinning far too widely.
+A face pressed close on the other side of the glass, grinning far too widely.
 
 Carter jumped. "Dammit, Rupert, just knock, would you?"
 
