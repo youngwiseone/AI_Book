@@ -248,9 +248,7 @@ He got Rae on the communicator. She wanted to meet at the shaft. Carter swung hi
 
 "Carter, we're not alone in here."
 
-Her words ended in static.
-
-Then came a warning tone from LaN, a heavy impact, and silence.
+Over the static came the slow groan of bending metal.
 
 Carter ran.
 
