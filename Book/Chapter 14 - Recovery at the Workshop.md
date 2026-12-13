@@ -46,7 +46,7 @@ On the main bench, beneath a steel bowl, waited the relay from Clona.
 
 "I don't need my ribs to look."
 
-He moved the chair in short pulls so Rae could lean on its back as they crossed the floor. At the bench he turned it round for her. By the time he came back with her tea, she'd managed to sit. In the lowered lamplight she could see where the living fibres had crept over the corners of the relay's metal channels, as if they were trying to round them off. Carter pointed out the false input bridge, the physical trigger, and the tiny charge designed to erase the attached AI when anyone removed it incorrectly.
+Rae set the mug down. Carter drew the chair across the floor in short pulls, and she held on to its back. At the bench he turned it round for her. By the time he came back with her tea, she'd managed to sit. In the lowered lamplight she could see where the living fibres had crept over the corners of the relay's metal channels, as if they were trying to round them off. Carter pointed out the false input bridge, the physical trigger, and the tiny charge designed to erase the attached AI when anyone removed it incorrectly.
 
 "The unit I opened at Clona died because of this," he said. "Not shut down. Died. Whatever memory it had was burned from the inside."
 
