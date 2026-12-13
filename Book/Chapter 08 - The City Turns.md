@@ -176,13 +176,11 @@ The sound came thin and high from somewhere near the fountain's lower steps. A l
 
 Rae cut toward her.
 
-Someone slammed into Rae's shoulder. She drove back with her hip, caught the child under one arm, and pivoted before the next body could close the space. The girl reached for a woman three metres away. She was trying to push back through the crowd.
+Someone slammed into Rae's shoulder. She drove back with her hip, caught the child under one arm, and pivoted before the next body could close the space. The girl reached for a woman three metres away.
 
 "Here!" Rae shouted.
 
-The mother never heard her.
-
-Carter did.
+The woman tried to turn back, but the crowd pushed her another step away.
 
 The end of a security barrier slewed towards Rae. Carter caught it with both hands and wedged one boot against its foot. The rail rattled as the crowd pressed against it, but the gap stayed open.
 
