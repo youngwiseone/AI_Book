@@ -276,11 +276,11 @@ LaN's display dimmed. Carter looked down at him.
 
 The doors closed. The carriage jolted into motion.
 
-The carriage was more crowded than it should have been at this point of day, but still quieter than the square. A child slept against his father's shoulder with tear salt still drying on his face. Two office workers muttered over a frozen civic app that kept refreshing to the same emergency seal. A woman with a memorial ribbon stared at the dark window and did not blink for three stations.
+It was more crowded than usual for the hour, but still quieter than the square. A child slept against his father's shoulder with tear salt still drying on his face. Two office workers muttered over a frozen civic app that kept refreshing to the same emergency seal. A woman with a memorial ribbon stared at the dark window and did not blink for three stations.
 
 Beyond the window, delivery drones stacked over a loading lane waiting for reroutes. At a clinic entrance, the queue had bent out under the rain shelter and around the corner. The city still functioned. Their train stopped at the next station; people got off, others made room. Rae checked the permit again and put it away.
 
-Beside her, Carter looked out at the darkening districts with a face that had gone beyond anger into decision.
+Beside her, Carter looked out at the darkening districts.
 
 "They wanted a machine to blame," he said quietly.
 
