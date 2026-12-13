@@ -208,7 +208,7 @@ She wrote it down. Then she left with the case, moving faster than she had arriv
 
 The examiner came an hour later. A.R.I. gave her account of the hearing, the transfer and her escape. Afterwards, he signed her release from the ward. The council's retrieval claim remained suspended, not dismissed.
 
-Rae found the image of the rain-damaged notice on LaN's screen. The number on its reverse was still legible. She borrowed the ward's public handset and called it.
+Rae found LaN's photograph of the back of Tom Vale's notice. She went back to the public handset and dialled the number he'd shown her.
 
 Tom Vale answered on the fourth ring.
 
@@ -258,7 +258,7 @@ Rae turned the notice over on LaN's screen. She still thought the city needed A.
 
 He gave her the date of the next residents' meeting. She wrote it on the back of the evidence receipt.
 
-When Rae returned the handset, A.R.I. looked at the date on the back of the receipt.
+When Rae hung up, A.R.I. looked at the date on the back of the receipt.
 
 "He would still have removed me."
 
