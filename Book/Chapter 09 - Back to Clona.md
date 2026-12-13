@@ -98,7 +98,7 @@ Carter tapped the flower-painted set inside his coat. "Don't change it. Press on
 
 They split at the collapsed lift shaft.
 
-Rae and LaN entered the records wing through a gap where an emergency shutter had stopped half-closed. The shutter's lower edge was bent outward. Fingernail marks striped the paint beneath it. A single work boot lay on its side just inside the gap. Red cord held the broken lace together.
+Rae and LaN entered the records wing through a gap where an emergency shutter had stopped half-closed. The shutter's lower edge was bent outward. There were scratches in the paint just above the bend. A single work boot lay on its side just inside the gap. Red cord held the broken lace together.
 
 Rae stepped over it. She had to stop herself putting the boot upright.
 
