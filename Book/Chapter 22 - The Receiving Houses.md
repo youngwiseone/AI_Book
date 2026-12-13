@@ -76,7 +76,7 @@ Carter put the drawing back in his coat.
 
 The pump beneath the cover was older and smaller. New copper crossed a body dark with successive layers of paint. He scraped a patch clear with his thumbnail and found the stamped number.
 
-Miri brought a book held together by two different colours of cord. A thumbprint marked the page before she opened it.
+Miri brought a book held together by two different colours of cord. She opened it to a page with a thumbprint in the corner.
 
 "My mother copied these," she said. "Before the lower rooms got damp. I put the repairs in the back."
 
