@@ -10,7 +10,7 @@ He was halfway to the lift bank when Rupert caught him by the elbow.
 
 "Not here," Rupert said quietly.
 
-Carter turned. Rupert's collar sat crooked and one cuff was still folded back. He had followed in a hurry.
+Carter turned. Rupert's collar sat crooked and one cuff was still folded back.
 
 Rupert pointed towards the camera inside the lift. "I know a different way out. Come on."
 
@@ -58,7 +58,7 @@ Rupert's unit lit again. A.R.I.'s face appeared above a new caption: CONTROLLED 
 
 "What did they make her say this time?"
 
-Rupert hesitated, and Carter knew immediately that the answer mattered.
+Rupert hesitated.
 
 "That autonomous judgment should be returned to human authority. In her voice. Not just a headline with her name on it."
 
