@@ -114,7 +114,7 @@ The synthetic skin was warm. Not warm enough to pass for human, but near enough 
 
 "I can see you are not so easily swayed by the calming atmosphere. Others like yourself usually skip straight to asking whether I can lie," A.R.I. said.
 
-Rae raised an eyebrow. She was being stereotyped from the get-go. It was a valid question, though. "Well, can you?"
+Rae raised an eyebrow. "Well, can you?"
 
 "Yes," A.R.I. said. "Under very specific conditions. I am an extension of the government body and follow similar rules when trying to minimise negative impacts."
 
