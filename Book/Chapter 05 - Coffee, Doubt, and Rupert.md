@@ -292,7 +292,7 @@ Rae's mouth tightened. "We need access to the factory."
 
 "That decision is above your clearance," the aide snapped, as if speaking to a bothersome insect.
 
-Blade looked from the aide to A.R.I. His composure slipped. The concern was brief but real. He had not expected this either.
+Blade looked from the aide to A.R.I. He opened his mouth, then glanced at the security officer.
 
 A.R.I.'s gaze moved once between Rae and Carter.
 
