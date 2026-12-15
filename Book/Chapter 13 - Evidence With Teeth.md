@@ -38,7 +38,7 @@ Not dead, then.
 
 He looked for the next door. One collapse had not stopped it, and he had no spare hands.
 
-They reached the machine graveyard. Carter stopped beside the damaged AI unit he had opened earlier. Its screen remained blank. The relay had stopped steaming in the tray where he had dropped it. He couldn't reach it without putting Rae down.
+The passage opened into the machine graveyard. Carter recognised the bent lifting arm before he could see the rest of the unit. Its screen was still dark. The relay had stopped steaming in the tray where he had dropped it. He couldn't reach it without putting Rae down.
 
 "LaN, can you lift that relay?"
 
