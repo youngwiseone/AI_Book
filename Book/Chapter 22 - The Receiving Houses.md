@@ -626,8 +626,8 @@ From the doorway, Miri asked if the trolley was finished. Carter pushed it towar
 
 On the way home, Rae stopped at the transport office with Tom's appeal receipts. The clerk told her to try the depot. Rae laid Iva's signed account beside the receipts. The depot had already sent them here. The clerk stamped Iva's account and handed Rae a copy. Beside the stamp, in blue ink, was the name of the office that could book the meeting.
 
-Carter went on ahead with A.R.I. At the workshop, he put the photographs of the lower installation in an empty parts drawer. He labelled it with the washhouse address, not the name of a discovery.
+Carter went on ahead with A.R.I. By the time Rae got back, the photographs of the lower installation were in an empty parts drawer. Carter had labelled it with the washhouse address, not the name of a discovery.
 
-Carter left Rupert's bench as it was and took Miri's worn key to his own vice.
+Rupert's bench was untouched. At his own vice, Carter was fitting Miri's worn key between the jaws.
 
 The hook under the cover was empty. He still owed Miri a spare.
