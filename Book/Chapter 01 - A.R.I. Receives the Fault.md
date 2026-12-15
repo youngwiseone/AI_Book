@@ -94,7 +94,7 @@ While Blade entered the names, A.R.I. opened the factory report again. It still 
 
 The running water covered the first words as the officials turned to leave. A.R.I. caught the rest on the microphone just outside the door.
 
-"Keep a close eye on Rae and Carter," one voice said quietly. "They could be trouble. We will handle the official response."
+"Keep an eye on those two," one voice said. "We'll handle the official response."
 
 Blade was still beside the dais, entering the two names into the assignment. He left only after the system accepted them.
 
