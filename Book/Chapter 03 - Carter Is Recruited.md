@@ -46,7 +46,7 @@ Above the basin, the mirror had a crack in one corner and a thin strip of diagno
 
 "Still hurts though," he muttered to his reflection. He went through to the kitchen.
 
-The kitchen was hardly bigger than a decent storage cage, but it did the job. One old table. Two unmatched chairs. A bench stained by coffee rings and repair notes. A fruit bowl currently losing the argument against time. Chel’s chair stood opposite his, with parts on the seat he meant to sort later. Her rose-and-daisy wallpaper was still behind it. A recipe card beside the spice rack had a correction in her handwriting and another beneath it in his. Neither of them had liked the first version of the stew.
+The kitchen was hardly bigger than a decent storage cage, but it did the job. One old table. Two unmatched chairs. Coffee rings on the bench. A repair note under the sugar jar. A fruit bowl currently losing the argument against time. Chel’s chair stood opposite his, with parts on the seat he meant to sort later. Her rose-and-daisy wallpaper was still behind it. A recipe card beside the spice rack had a correction in her handwriting and another beneath it in his. Neither of them had liked the first version of the stew.
 
 Above the bench, a row of salvaged magnetic strips held cutlery, spare screws, and one small socket wrench nobody had bothered to move back to the garage. The kitchen window looked onto the yard, where half-repaired chassis sat beneath patched tarps and rainwater gathered in old tyre rims. A service drone missing one arm slumped beside the fence waiting for parts, looking so dejected in the darkness that Carter had once threatened to paint a smile on it just to stop the thing lowering the mood.
 
@@ -86,7 +86,7 @@ Rupert reached into his satchel and placed a sealed file on the table.
 
 Clona.
 
-The name alone was enough to sour the room.
+Carter left the file where it was.
 
 "I was told to ask for your help regarding A.R.I.," Rupert said.
 
