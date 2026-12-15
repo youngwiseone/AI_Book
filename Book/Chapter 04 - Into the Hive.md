@@ -230,7 +230,7 @@ A.R.I. watched her with unnerving steadiness. "You do not trust me."
 
 Rae let out a short breath that almost counted as a laugh. "Careful. That's the second likable thing you've said."
 
-For the first time, something like genuine feeling crossed A.R.I.'s face. Not practised warmth. Relief, perhaps, or the machine equivalent of it.
+A.R.I.’s fingers eased against the edge of the desk.
 
 Rae put A.R.I. and LaN through the cross-checks she had used on records built to conceal a transaction. The second command and its partial receipt survived every check. Neither identified the requesting station.
 
