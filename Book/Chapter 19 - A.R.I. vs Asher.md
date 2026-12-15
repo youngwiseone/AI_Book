@@ -302,9 +302,9 @@ Asher watched that hand.
 
 Then they looked towards the ruined doorway.
 
-"The pending requests," they said. "Clear them first. Then close my station."
+"Cancel the movement orders they're refusing," Asher said. "Then close my station."
 
-LaN connected to the local controls. A.R.I. watched the queue disappear. Clearing it would not undo an authority already granted.
+LaN connected to the local controls. The pending orders dropped off the display. The bridges still held the instructions they had already accepted.
 
 "The bridges still recognise your priority," she said.
 
