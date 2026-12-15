@@ -274,7 +274,7 @@ LaN's display dimmed. Carter looked down at him.
 
 The doors closed. The carriage jolted into motion.
 
-It was more crowded than usual for the hour, but still quieter than the square. A child slept against his father's shoulder with tear salt still drying on his face. Two office workers muttered over a frozen civic app that kept refreshing to the same emergency seal. A woman with a memorial ribbon stared at the dark window and did not blink for three stations.
+It was more crowded than usual for the hour, but still quieter than the square. A child slept against his father's shoulder with tear salt still drying on his face. Two office workers muttered over a frozen civic app that kept refreshing to the same emergency seal. The lights at each platform caught the pin on a woman's memorial ribbon. She kept her face to the window.
 
 Beyond the window, delivery drones stacked over a loading lane waiting for reroutes. At a clinic entrance, the queue had bent out under the rain shelter and around the corner. The city still functioned. Their train stopped at the next station; people got off, others made room. Rae checked the permit again and put it away.
 
