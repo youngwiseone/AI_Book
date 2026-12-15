@@ -168,7 +168,7 @@ He left a space beside her name for what she would need.
 
 By the time the chairs were stacked, they had two appointments to request, Iva's signed account and a list of people willing to go. They did not have a different freight route.
 
-Rae folded the coat while the mother settled the boy against her shoulder. Outside, another truck slowed for the bend. Its brakes complained the whole way through.
+Rae lifted the coat off the chairs and laid it over the boy’s back. His mother caught the sleeve before it dragged on the floor. Outside, another truck slowed for the bend. Its brakes complained the whole way through.
 
 A.R.I. stood beneath the hall light with her name card still attached.
 
