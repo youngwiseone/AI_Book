@@ -116,5 +116,5 @@ Carter stood over them pretending to regret the entire gesture.
 
 "Then you will have something to complain about when you repair it," Rupert replied.
 
-Carter scratched his nose to cover a smile. Then he sat down beside them. Chel leaned against his leg. Rupert steadied the case on his knee and painted until Carter spotted the yellow thumbprint on his boot.
+Carter scratched his nose to cover a smile. Then he sat down beside them. Chel leaned against his leg. Rupert shifted Carter's boot out of the way and steadied the case on his knee. He got three more petals done before Carter spotted the yellow thumbprint on the toe.
 
