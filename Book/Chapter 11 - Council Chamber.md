@@ -164,7 +164,7 @@ There was a wet click somewhere deep in the throat.
 
 "Replace..."
 
-Every person on the bench changed before A.R.I. understood why. Venn straightened. One legal officer lowered his eyes. Even Sera's composure went stiller, which in her was a form of alarm.
+Venn straightened. One of the legal officers lowered his eyes. Sera's folded hands tightened.
 
 The figure came closer to the glass.
 
