@@ -306,7 +306,7 @@ Then they looked towards the ruined doorway.
 
 LaN connected to the local controls. The pending orders dropped off the display. The bridges still held the instructions they had already accepted.
 
-"The bridges still recognise your priority," she said.
+"They will still take orders from you," A.R.I. said.
 
 "I know."
 
