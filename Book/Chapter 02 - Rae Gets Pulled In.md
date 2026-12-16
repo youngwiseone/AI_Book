@@ -50,9 +50,9 @@ She gave him a thin smile back and sat only when he gestured towards the chair.
 
 "As much as it pains me to arrange a meeting in person," Blade said, voice low and dry, "there are matters I would prefer discussed somewhere more secure than the public channels. I do not wish to keep you longer than necessary."
 
-He opened a drawer, withdrew a syringe, and drove it into his own arm with the bored efficiency of long habit.
+He opened a drawer, withdrew a syringe, and drove it into his arm.
 
-Rae flinched despite herself.
+Rae flinched.
 
 Blade gave a short, humourless snort. The empty syringe hit the dartboard on the far wall with a dry tap and hung there among the others. Blade braced both hands on the desk to lower himself into the chair. One shoulder shook. A line of blisters showed above his collar.
 
@@ -178,7 +178,7 @@ LaN filed a copy of the pending request beside the shutter footage reference.
 
 Rae sat back. "Now I'll talk to A.R.I."
 
-Blade pushed the drawer shut with his hip. Across the room he keyed open what Rae had taken for a cupboard, tapping in the number with the tip of one talon.
+Blade stood and nudged the drawer shut with his hip. Across the room he keyed open what Rae had taken for a cupboard, tapping in the number with the tip of one talon.
 
 A lift waited on the other side. Its mirror had a cloudy patch at shoulder height.
 
