@@ -66,7 +66,7 @@ LaN rested in her lap while she repaired the crack Carter had already repaired b
 
 Across the corridor, Carter sat with Rupert's body beneath a white transport cloth.
 
-He had gone back to the cafe when the cordon lifted. A recovery crew found Rupert beneath the broken table where Carter had left him. The painted radio lay on the floor beside his hand, its antenna snapped. Carter picked it up before they moved the body.
+Carter had told her what happened when he went back to the café. Once the cordon lifted, the recovery crew found Rupert beneath the broken table where he'd left him. The painted radio lay on the floor beside his hand, its antenna snapped. Carter picked it up before they moved the body.
 
 The crew asked which facility should receive a damaged artificial unit.
 
