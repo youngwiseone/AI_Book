@@ -118,7 +118,7 @@ Rae photographed it where it hung, then took a second image wide enough to inclu
 
 She marked the room on the floor plan and photographed the empty screw holes where the terminal had been.
 
-Five technicians had entered the pressure wing during the night before the explosion. Four names belonged to Clona staff killed the next morning. The fifth field contained no name, only a military procurement code.
+The pressure wing's last night shift had five entries. Four names belonged to Clona staff killed the next morning. The fifth row held a military procurement code instead of a name.
 
 LaN searched his local archives. "Supplier dissolved eleven years ago. Biological coordination equipment. Wartime exemption classification."
 
