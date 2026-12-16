@@ -222,7 +222,7 @@ Rupert looked down at the scan still open on his wrist. "When we woke the relay,
 
 Carter came around the table. "Hold still."
 
-He pulled Rupert's collar aside. A dark metal barb had been driven between two synthetic vertebrae and grown over with material matched to Rupert's outer tissue. The installation was recent. Clean enough that ordinary sensation filters had accepted it as part of him.
+He pulled Rupert's collar aside. A dark metal barb had been driven between two synthetic vertebrae and grown over with material matched to Rupert's outer tissue. The new tissue still stood in a ridge around the metal.
 
 Carter recognised the design immediately.
 
