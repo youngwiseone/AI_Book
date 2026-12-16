@@ -80,7 +80,7 @@ Rupert looked faintly offended by the very idea. "I am pleased to say that is no
 
 He took a cautious sip of the coffee, made a face as though Carter had handed him solvent by mistake, and pushed the mug several inches away from himself.
 
-"What brings you here then?" Carter asked, retrieving Rupert's abandoned cup and pouring it into his own.
+"What brings you here then?" Carter tipped Rupert's coffee into his own mug.
 
 Rupert reached into his satchel and placed a sealed file on the table.
 
