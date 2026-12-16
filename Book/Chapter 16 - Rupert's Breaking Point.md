@@ -74,7 +74,7 @@ The bee came back to the daisy in his hand. Rupert stopped turning the stem. Its
 
 The workshop hammering stopped.
 
-Carter emerged carrying two black field communicators and a tin of paint. He stopped at the edge of the grass before coming over.
+Carter emerged carrying two black field communicators and a shallow tin full of paint pots. He stopped at the edge of the grass before coming over.
 
 He crossed the lawn and stepped directly on the empty place where Rupert had picked the daisy.
 
@@ -108,7 +108,7 @@ Rupert laid the daisy beside his knee and took one communicator. Its casing was 
 
 Rupert held it against his chest. "I shall improve it."
 
-He opened the paint, glanced at the daisy beside his knee, and began adding flowers to the casing. Small yellow daisies first, then green stems curling around the damaged corner. Carter handed Chel the other set. She joined Rupert, drawing hers larger and less carefully.
+He prised open the yellow pot, glanced at the daisy beside his knee, and began adding flowers to the casing. Small yellow daisies first, then green stems curling around the damaged corner. Carter handed Chel the other set. She joined Rupert, drawing hers larger and less carefully.
 
 Carter stood over them pretending to regret the entire gesture.
 
