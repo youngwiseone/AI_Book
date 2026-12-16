@@ -114,8 +114,6 @@ Rae shook her head immediately. "Not until we know what happened."
 
 Carter straightened. "Don't you dare confess to something because a crowd wants a neck."
 
-The phrase was anatomical and therefore inaccurate. His meaning was not.
-
 "Responsibility and causation are different," A.R.I. said. "Clona operated under my supervision. I can acknowledge the first without falsely asserting the second."
 
 "People won't hear the difference," Rupert said.
