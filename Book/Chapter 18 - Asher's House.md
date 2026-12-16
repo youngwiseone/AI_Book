@@ -36,7 +36,7 @@ The bench where she used to wait after school was still under the window. Beside
 
 Asher's voice came from the adjoining room.
 
-At the doorway, LaN touched her wrist. Rae lowered her arm and let him climb down. He moved to one side of the doorframe, clear of her boots, and turned his screen towards the room.
+At the doorway, LaN touched her wrist. Rae lowered her arm and let him climb down. He moved to one side of the doorframe, clear of her boots. Rae caught the house address and the yard truck's number on his screen before he turned it towards the room.
 
 Rae entered and stopped.
 
