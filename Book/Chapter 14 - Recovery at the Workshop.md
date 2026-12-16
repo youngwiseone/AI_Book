@@ -244,7 +244,7 @@ He moved the saucepan half an inch. The spoon completed another circuit and caug
 
 She turned her chair rather than twist towards the cupboard, and slid two bowls out while he loosened the clamp. He pulled a cord hanging beside the table; the extractor rattled awake above the stove.
 
-Rae looked at the cord, then at the switch less than an arm's reach from it.
+Rae looked from the cord beside her chair to the switch above the stove.
 
 "So you don't have to stand up?"
 
