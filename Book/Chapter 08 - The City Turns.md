@@ -70,7 +70,7 @@ The grey jackets had reached the base of the fountain. They raised identical sig
 
 A younger woman near the mourning wall turned on the grey mass with such force Rae thought she might strike somebody.
 
-She wore a Clona worker badge still clipped to her coat. Her eyes were red-rimmed and bloodless with fatigue.
+She wore a Clona worker badge still clipped to her coat.
 
 "My brother was on second shift," she shouted. "You don't get to turn him into your campaign!"
 
