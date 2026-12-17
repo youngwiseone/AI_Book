@@ -130,7 +130,7 @@ Carter got his head in as far as the first hinge and no further.
 
 “There’s a hook on this side. When the wheel comes round it picks the hook up. The hook pulls the wire and the bell rings. And that,” LaN said, lighting up a narrow strip of brass by the hook, “is a pencil.”
 
-A tiny, blunt stick of graphite sat in the end of a sliding arm. It had worn a dark band across the wheel. Every time the tap opened the arm moved the width of a finger and left a little mark outside the band.
+A tiny, blunt stick of graphite sat in the end of a sliding arm. It had worn a dark band across the wheel. Every time the tap opened the arm moved the width of a finger and left a mark outside the band.
 
 Miri got down on one knee beside him.
 
@@ -140,7 +140,7 @@ Miri got down on one knee beside him.
 
 “Then can you do me a favour and make it stop?”
 
-He looked back at the row of numbers. Every three hours somebody had turned on a tap. Every three hours the thing in the wall had sent a little mark back down the line to say somebody was still here to turn one on.
+He looked back at the row of numbers. Every three hours somebody had turned on a tap. Every three hours the thing in the wall had sent a mark back down the line to say somebody was still here to turn one on.
 
 He’d seen a pencil like that before, in Chel’s desk. A box of them, each in its own little sleeve. He’d used one to mark the length of a piece of skirting when they were doing up the kitchen and she’d made him go through a whole bloody bag of sawdust to find it.
 
@@ -190,7 +190,7 @@ Water hit the sink. The pencil moved, came back, moved again. Behind it the litt
 
 Carter took the slip off the floor and put it beside the drawing.
 
-There were three marks. One for the water, one for the temperature according to the little row of symbols in the book, and the last a broad, dirty smear across the paper. He looked at the slot. It had been made to take something considerably thicker.
+There were three marks. One for the water, one for the temperature according to the row of symbols in the book, and the last a broad, dirty smear across the paper. He looked at the slot. It had been made to take something considerably thicker.
 
 “What’s missing?” he asked.
 
@@ -220,7 +220,7 @@ From under the bench LaN said, quite quietly, “It’s asked for another one.�
 
 Miri gave him a look. “And what am I going to do about the noise?”
 
-He took his screwdriver out and held his hand up to the bell. It was quite loose on the wall. Four turns and he had it off the bracket, clapper and all.
+He took his screwdriver out and held his hand up to the bell. It was quite loose on the wall. Four turns and he had it off the bracket, clapper and all. With his free hand he unhooked the soap and put it on the draining board.
 
 “How’s that?”
 

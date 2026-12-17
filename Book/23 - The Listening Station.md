@@ -34,7 +34,7 @@ The old man stood up with considerable assistance from the leg of a table.
 
 “Who?”
 
-“Likes to tell you you’ve walked through something. You haven’t. She’s been telling me for years.”
+“Reckons everyone’s walked through something. You haven’t. She’s been telling me for years.”
 
 He put a small bunch of keys in Rupert’s hand.
 
@@ -92,17 +92,17 @@ He had six minutes.
 
 At the back of the cupboard, hanging from two small nails, was the other half of the picture Chel had drawn.
 
-He’d known it would be there. He’d been lying in bed looking at the drawing on his little box, turning it over and over, trying to work out why she’d bothered to put feet on one bath when it occurred to him he could do the same thing with the rest of the box.
+He’d known it would be there. He’d been lying in bed looking at the drawing on his box, turning it over and over, trying to work out why she’d bothered to put feet on one bath when it occurred to him he could do the same thing with the rest of the box.
 
 There’d been a hundred or so faint impressions on it. A grocery list, a very nice rubbing of the stitching on the inside of her bag, two pages of calculations, the top of his head at about fourteen, a fingerprint he recognised as his own. Under those, just visible against the light, the shape of a pair of shoes hanging by their laces and the words *other people who used the fridge*.
 
 And in the corner, another bloody duck.
 
-She’d drawn a little line on it, from the beak to the eye.
+She’d drawn a line on it, from the beak to the eye.
 
 He took the sheet off the nails.
 
-On the wall behind it was a little square recess with a sharp, clean edge. He’d seen the same shape under the gold casing of the thing they’d taken round the block. He’d brought the piece out of his side in his breast pocket.
+On the wall behind it was a square recess with a sharp, clean edge. He’d seen the same shape under the gold casing of the thing they’d taken round the block. He’d brought the piece out of his side in his breast pocket.
 
 He’d been quite certain he was going to put it in there.
 
@@ -146,7 +146,7 @@ He could also remember making a very definite decision to leave the bloody thing
 
 This time he tied the end of the chain skirt to the rail before going back inside.
 
-In the wall above the little square a pale strip of light had come on. At one end of it a circle moved slowly round a point. At the other, a second circle with a piece missing out of the side. Between them lay a row of little boxes, each just big enough to take the thing he’d put in the wall.
+In the wall above the square a pale strip of light had come on. At one end of it a circle moved slowly round a point. At the other, a second circle with a piece missing out of the side. Between them lay a row of little boxes, each just big enough to take the thing he’d put in the wall.
 
 He could feel them, the way he could feel the gap at the back of his mouth where he’d lost a tooth at school. Chel had put a new one in that night. It’d been two years before his tongue stopped looking for the hole.
 
@@ -258,7 +258,7 @@ He put his hand in his pocket.
 
 It came away empty.
 
-He had a moment of absolute panic before he remembered he’d put the square back where it belonged. In the little row under his ribs. He lifted his shirt to make sure.
+He had a moment of absolute panic before he remembered he’d put the square back where it belonged. In the row under his ribs. He lifted his shirt to make sure.
 
 The old man watched with considerable interest.
 
@@ -278,7 +278,7 @@ The second time the old man asked what he’d brought back, Rupert was able to g
 
 The two orders were still in him, one from each end of the shaft. He could put them beside one another now. He could feel the weight waiting at the top and the hands underneath it and the terrible anxious hurry of the woman on the chain. Both crews ready for the change. Both had said so. Alongside their answers, in the part of the room that had known what needed doing about the supply to the southern rooms, there were two little pictures.
 
-He put them on the inside of his wrist.
+He put them on the inside of his wrist. In the corner of each was the same little sunburst, the old administration’s mark. Under it the same name as the one on Eda’s order.
 
 One showed men getting up from their beds. The other showed the lowering of the cradle. Each had a dispatch time, an audience and a reason for sending it.
 

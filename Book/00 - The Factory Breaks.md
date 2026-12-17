@@ -4,7 +4,7 @@ From high above, the Clona factory looked like a hive just coming awake. People 
 
 Out on the road, the early bus drew up beside the factory fence. The driver let the doors stay open for a woman running from the far end of the block. Most mornings there was somebody. Beyond the fence, the day shift came in past the old iron gate, which still had the holes from the war in it. The new gate opened by itself, but the little one beside it was quicker when somebody held it.
 
-Down by the engine chamber a trolley had lost a wheel. Someone had hung a DO NOT USE sign from the handle. Somebody else had loaded it anyway. Len took the top crate off and set it down. It was a two-person job to get the rest off without tipping it. He was looking for a second pair of hands when the washers in the crate began to rattle.
+Down by the engine chamber a trolley had lost a wheel. Someone had hung a DO NOT USE sign from the handle. Somebody else had loaded it anyway. Len asked for a hand, got a laugh from the bastards at the far end of the bench and took the top crate off and set it down. It was a two-person job to get the rest off without tipping it. He was trying to get somebody to put the kettle down and come over when the washers in the crate began to rattle.
 
 The gantries kept clicking. He put his glove to the rail, and the rail was shaking too.
 
@@ -14,7 +14,7 @@ Cold air spilled from the vent onto the back of his neck. It stopped. A warning 
 
 It went again.
 
-At the chamber window, the foreman was pressing the release control. Each time it gave the same little tone. Behind the glass one of the engineers put both hands on a lever and leant back. A second man grabbed him round the waist to help. The worker could see their mouths moving. A line of steam widened behind them until he couldn’t see their faces.
+At the chamber window, the foreman was pressing the release control. Each time it gave the same little tone. Behind the glass one of the engineers put both hands on a lever and leant back. A second man grabbed him round the waist to help. Len could see their mouths moving. A line of steam widened behind them until he couldn’t see their faces.
 
 A bolt hit the glass. A white star appeared at the height of his throat.
 

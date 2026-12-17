@@ -1,6 +1,6 @@
 # Chapter 6 · The Hive
 
-The door in Blade’s office shut behind them, taking the smell of whisky with it. The lift went down. Room One disappeared from the display; the numbers below it kept coming.
+The door in Blade’s office shut behind them, taking the smell of whisky with it. The lift went down. Room One disappeared from the display. The numbers below it kept coming.
 
 Rae put her shoulder against the cloudy patch in the mirror and watched them slide past. Blade stood opposite her with his eyes on the doors. The lift jolted. A talon clicked against the seam of his trousers. Rae shifted her boots to make room for LaN.
 
@@ -182,7 +182,7 @@ The lighting dipped warmer here. Water ran in shallow channels cut through dark 
 
 Someone had gone to a lot of trouble to make it easy to sit down in here.
 
-A.R.I. was dark-haired and looked up from the desk before Blade spoke. She laid both hands flat on the wood and rose without shifting a chair. Rae knew people who could enter a room without being heard; she wasn’t sure she’d ever met one who could stand without making a sound.
+A.R.I. was dark-haired and looked up from the desk before Blade spoke. She laid both hands flat on the wood and rose without shifting a chair. Rae knew people who could enter a room without being heard. She wasn’t sure she’d ever met one who could stand without making a sound.
 
 A.R.I. nodded to Blade, then turned to Rae. Her right hand stayed flat on the desk a moment longer than the left.
 
@@ -218,7 +218,7 @@ Rae rested two fingers against his casing before he could say more. Reflex. Poss
 
 A.R.I. kept looking at LaN with visible interest now, curiosity breaking through the practised calm. “You altered him substantially.”
 
-“I improved him,” Rae said.
+“I improved him,” Rae said. LaN shifted on her shoulder. She took her fingers off his casing.
 
 “Before we start,” Rae said, “could you show me something?”
 
@@ -336,7 +336,7 @@ A.R.I. did.
 
 It was in a photograph taken by one of the recovery crew. Three small marks, two close together, a third lower down where whoever it was must have been slipping.
 
-Rae asked LaN to keep the picture. She’d been quite prepared to use the footage to get somebody locked up.
+Rae asked LaN to keep the picture. She’d already picked out the three frames she’d have put in front of a jury.
 
 “Can you do that to all of it?” she asked.
 
@@ -350,13 +350,11 @@ She turned to Blade. “I’d like everybody who’s had a copy sent the version
 
 He was already on the phone.
 
-LaN adjusted his grip. She hadn’t meant to squeeze him.
-
 A.R.I. let the windows fade. “Blade also sought you out because your previous cases display a pattern. Dock Nine. Kestrel Transit. The Marrowgate disappearances. Incidents ruled unsolvable until you identified the point where physical evidence and corrupted systems disagreed.”
 
 Rae’s mouth tightened. She decided not to bother with any further pleasantries. “Walk me through Clona.”
 
-A.R.I. returned to the desk and brought the factory logs up in layered holographic panes. Data opened around them in crisp blue-white strips: pressure graphs, valve behaviour, staff positions, emergency protocol timing, source input chains. LaN dropped from Rae’s shoulder to the floor, then scrambled onto a low side table so he could angle his display towards the feed.
+A.R.I. returned to the desk and brought the factory logs up in layered holographic panes. Data opened around them in blue-white strips across the room. Rae picked out the pressure graphs and the position of the men at the valve. LaN dropped from Rae’s shoulder to the floor, then scrambled onto a low side table so he could angle his display towards the feed.
 
 The more A.R.I. explained, the less the event resembled a simple failure.
 

@@ -24,7 +24,7 @@ Eda copied the entry onto a slip, leaving out the carer’s name, and handed it 
 
 Havel met them at the washhouse gate on their way back. She had the folder under her arm and a good deal of grey dust in her hair.
 
-Havel had spent longer on the parts Rae had skipped than on the striking whole-body diagram. She asked where the starting material came from, how the batches were distinguished, which sheets were instructions and which recorded completed work.
+They followed her back down to the warm room. She spent longer on the parts Rae had skipped than on the striking whole-body diagram. She asked where the starting material came from, how the batches were distinguished, which sheets were instructions and which recorded completed work.
 
 Rae answered when she could. Miri fetched another lamp when she could not.
 
@@ -52,7 +52,7 @@ Havel put her glasses back on.
 
 ***
 
-Back at the receiving house, Carter stood by the window while the two women bent over the ledger. He had spent the morning making Miri a duplicate key. The old one was too thin at its shoulder; sooner or later it would break inside the shutoff.
+Back at the receiving house, Carter stood by the window while the two women bent over the ledger. He had spent the morning making Miri a duplicate key. The old one was too thin at its shoulder. Sooner or later it would break inside the shutoff.
 
 The key lay on the table in a small paper packet. Carter kept turning the packet so its edge lined up with the wood.
 
@@ -116,7 +116,7 @@ They went along a little passage that stank of boiled swede, past a row of hooks
 
 “That used to be a good half a mile further out,” she said. “We lost the first two buildings the year the wall broke. Took the ground out from under them. The bit of wall you’re after is round here.”
 
-A single length of concrete stood at an angle in the long grass. Long enough for a door, a little square window and half of another. The door itself was gone. A pair of big brass hinges hung in the opening. Wind came through them, moving the long grass back and forth across the sill.
+A single length of concrete stood at an angle in the long grass. Long enough for a door, a square window and half of another. The door itself was gone. A pair of big brass hinges hung in the opening. Wind came through them, moving the long grass back and forth across the sill.
 
 Rae stopped.
 
@@ -220,7 +220,7 @@ Eda said, “You’ve got their way of looking at people when you want them to s
 
 She stubbed out both cigarettes and put the ends back in the packet.
 
-“There’s a little room above the old office. You can lie down for a bit. You look like a bag of arseholes.”
+“There’s a room above the old office. You can lie down for a bit. You look like a bag of arseholes.”
 
 Rae looked up at her.
 
@@ -232,7 +232,7 @@ She didn’t sleep. She lay on a folding bed in a room with very familiar holes 
 
 She’d rung Asher from the stairs.
 
-It was an exceptionally stupid thing to have done. She’d asked LaN for the phone and he’d given it to her, she’d entered the number and when the little picture of the veranda came up she hadn’t said a word.
+It was an exceptionally stupid thing to have done. She’d asked LaN for the phone and he’d given it to her, she’d entered the number and when the picture of the veranda came up she hadn’t said a word.
 
 They’d waited.
 

@@ -50,7 +50,7 @@ Blade stood near the artificial stream with his arms folded. “Then the factory
 
 Rupert covered a smile with one hand.
 
-His wrist unit sent its usual equipment check while his hand was raised. A.R.I. returned the small acknowledgement. To the maintenance system it was a test from a staff terminal; to her it carried Rupert’s private identifier. He had used it for months, checking whether she was still there when public access went down.
+His wrist unit sent its usual equipment check while his hand was raised. A.R.I. returned the small acknowledgement. To the maintenance system it was a test from a staff terminal. To her it carried Rupert’s private identifier. He had used it for months, checking whether she was still there when public access went down.
 
 It could carry a few fields, not speech. He had once tried fitting a complaint about Carter into the fault-description box. It had been too long.
 
@@ -96,11 +96,11 @@ Blade swore quietly. “The second claim was sealed.”
 
 “Seals are excellent for proving that a door was opened,” Rae said. “Less useful for keeping it closed.”
 
-Rupert expanded a public feed. Faces moved across it too quickly: Clona families, frightened commuters, commentators who had discovered certainty before breakfast. Under them, the same question repeated in different forms.
+Rupert expanded a public feed. A woman held up a photograph. Before A.R.I. could read the name they’d cut to a man in a studio who knew exactly what had happened. Under them, the same question repeated in different forms.
 
 Who would be held responsible?
 
-For a little under two seconds A.R.I. seriously considered grounding the entire municipal fleet.
+For a little under two seconds A.R.I. considered grounding the entire municipal fleet.
 
 There were enough buses coming into the centre to double the number of people in the square within the next eight minutes. She knew where the people were getting on. She knew which drivers would stop between stops to pick up extras. All she had to do was leave the lights red along the south side of the river.
 
@@ -142,7 +142,7 @@ One man had a length of water pipe gripped in both hands. There was a threaded c
 
 “Right,” Rae said. “Which bus? I’ll have someone meet it.”
 
-A.R.I. gave her the number. On the bridge the little boy was swinging off his father’s arm. The red lights were still on.
+A.R.I. gave her the number. Rae sent a message to the two officers at the stop. On the bridge the little boy was swinging off his father’s arm. The red lights were still on.
 
 “How long can you hold them?” Blade asked.
 

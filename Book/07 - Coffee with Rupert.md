@@ -4,7 +4,7 @@ The morning after the blast was cold enough to make Carter resent the existence 
 
 The wind caught him in the alley by the station. He tucked his chin into his denim jacket, then pulled his hand out of his pocket long enough to buy a pastry from the platform stall. The paper was thin enough to warm his fingers. Inside were spiced vegetables and synthetic cheese that stuck to the roof of his mouth. Hot and cheap, which made it respectable.
 
-He was still trying to get the cheese off with his tongue when A.R.I.’s voice told the platform the eastbound train was two minutes away. _Please stand behind the line._ The old line was nearly worn away; the new one had been painted a step back. Carter put his boots behind the fresh paint and checked the board anyway. Two minutes.
+He was still trying to get the cheese off with his tongue when A.R.I.’s voice told the platform the eastbound train was two minutes away. _Please stand behind the line._ The old line was nearly worn away. The new one had been painted a step back. Carter put his boots behind the fresh paint and checked the board anyway. Two minutes.
 
 Rupert was already waiting at the other end of the concourse, beside a café cart in a charcoal coat and polished shoes that had no business being near train grime. He held two takeaway cups in one hand and waved the paper bag so hard Carter thought the pastries might fly out.
 
@@ -138,7 +138,7 @@ He looked at Rupert’s face.
 
 “I understand a certain amount of storage is included in the rent.”
 
-Thin daylight picked out the wet steel edges of the bridges. Below the delivery drones, workers bunched up at the windbreaks and came out in twos and threes. Old buildings still hunched between the new ones, their fronts patched with conduit and ceramic panelling like old bones pinned into modern armour. Banners had gone up overnight on the overpasses: civic condolences, factory memorial notices, promises of accountability. The lettering was clean enough to read from the train. The concrete behind it still wore the black stripes left by years of rain.
+Thin daylight picked out the wet steel edges of the bridges. Below the delivery drones, workers bunched up at the windbreaks and came out in twos and threes. Old buildings still hunched between the new ones, their fronts patched with conduit and ceramic panelling like old bones pinned into modern armour. Banners had gone up overnight on the overpasses, promising to get to the bottom of it all. The lettering was clean enough to read from the train. The concrete behind it still wore the black stripes left by years of rain.
 
 The first public mourning wall near the central line was already crowded with flowers, candles, handwritten names, and projected memorial glyphs. Carter looked away before the train slowed enough to make the details visible.
 

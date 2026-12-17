@@ -50,7 +50,7 @@ Carter looked at him. Rupert did not look away.
 
 “You were probably right,” Carter said. He wished that made him less angry about it.
 
-Rupert’s unit lit again. A.R.I.’s face appeared above a new caption: CONTROLLED TRANSITION. He closed it.
+Rupert’s unit lit again. There was A.R.I.’s face again, this time above the words CONTROLLED TRANSITION. He closed it.
 
 “Another one?” Carter asked.
 
@@ -156,13 +156,13 @@ That made Carter straighten.
 
 Rupert opened his personal unit again. This time he turned the screen towards Carter.
 
-A casualty entry filled it. A nurse in what a scribbled note described as the old dining room had finally put a name to the man in the bed by the wall. His identity was confirmed. *Wristband: Wren.* The correction had been returned twice.
+A casualty entry filled it. A nurse in what a scribbled note described as the old dining room had finally put a name to the man in the bed by the wall. Under his name the old entry still read *Wren*. The correction had been returned twice.
 
 “He’s been trying to ring his wife,” Rupert said. “Her number was on the terminal he left at work. He remembers most of it.”
 
 “Hospital can’t find her?”
 
-“They asked us. The contact office holds her number; comms can’t open that record. My team passed the request through and got told not to alter a confirmed notification.”
+“They asked us. The contact office holds her number. Comms can’t open that record. My team passed the request through and got told not to alter a confirmed notification.”
 
 Carter read the entry again. “They told her he was dead?”
 

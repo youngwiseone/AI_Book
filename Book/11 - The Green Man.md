@@ -56,9 +56,9 @@ There was a sweet smell beneath the burned insulation. Rae knew it from enhancem
 
 The factory’s public floors had produced civic AI components, pressure engines, and industrial control units. None required preservative gel.
 
-Just inside the entrance, a little brass lamp stood beneath an old maker’s plate. Someone had wiped the soot off the lettering and left the rest of the wall black. A maintenance instruction had been scratched into the shelf below it: KEEP THE RETURN CLEAR.
+Just inside the entrance, a little brass lamp stood beneath an old maker’s plate. Someone had wiped the soot off the lettering and left the rest of the wall black. Scratched into the shelf below it were the words KEEP THE RETURN CLEAR.
 
-A second hand had added: AND STOP PUTTING BLOODY CANDLES IN IT.
+Underneath, in another hand, AND STOP PUTTING BLOODY CANDLES IN IT.
 
 Carter moved a cold wax stump out of a drainage slot with the end of his screwdriver.
 
@@ -222,7 +222,7 @@ The man lay back down to look at her. “Because everybody was getting paid for 
 
 “Everybody on the floor. Even the ones that ate at their bench.”
 
-LaN’s light went out. In the dark she heard, quite close to her ear, “Four minutes, Rae.”
+LaN’s light went out. In the dark she heard, quite close to her ear, “Four minutes till the permit runs out, Rae.”
 
 She’d spent eight minutes lying on the floor.
 
@@ -278,7 +278,7 @@ It opened to Blade’s authorisation.
 
 The room beyond was a laboratory.
 
-Restraint frames lined one wall. Their proportions varied: human, machine, and shapes somewhere between. On the opposite side, alignment rigs surrounded a central cradle built to hold a civic AI unit. Fine tubes ran from biological reservoirs into mechanical interface tools.
+Restraint frames lined one wall. Some would fit people. Others had stops for wheels as well as straps for wrists. On the opposite side, alignment rigs surrounded a central cradle built to hold a civic AI unit. Fine tubes ran from biological reservoirs into mechanical interface tools.
 
 The workstations had been wiped. One buckle still held a sliver of synthetic skin, curled where it had dried. There was blood under the floor rail, out of reach of a mop. Tool impressions in the central cradle matched the access points Carter had shown her in A.R.I.’s data model.
 

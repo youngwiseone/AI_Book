@@ -114,7 +114,7 @@ Eda cleared a place on the kitchen table and put a bag of hot chestnuts between 
 
 Half the founding instruction concerned drainage, transport losses and the recurring failure to keep the receiving houses supplied with clean feeding equipment.
 
-The authorising body was named in full: the Original Intelligence’s continuity administration. Its recorded authority was carried into the transport ledger, then into acknowledgements from the installations. The office had used the same account across the surviving chain. It had paid for the work, assigned the destinations and answered complaints about the deliveries.
+The order came from the continuity administration of the Original Intelligence. Its full name ran the width of the page. Its recorded authority was carried into the transport ledger, then into acknowledgements from the installations. The office had used the same account across the surviving chain. It had paid for the work, assigned the destinations and answered complaints about the deliveries.
 
 The instruction classified the programme as restoration following the cessation of the war. It named depleted preserved-human stocks and ordered their distribution between several growth facilities rather than keeping the entire reserve in one place.
 
@@ -130,11 +130,11 @@ Rae had heard that word all her life. Roads. Reservoirs. Houses. The systems tha
 
 Here, somebody had specified how many people the houses would need to receive.
 
-She kept her hand on the population note. Asher had never described this room full of children who needed somebody to feed them. She could almost hear the answer they would have given her: another dependency, another way of making humanity unable to leave.
+She kept her hand on the population note. She could almost hear Asher telling her it was a bloody clever way of making sure there’d always be someone to keep the lights on.
 
 She turned back to the driver’s unpaid hours. Whatever else it had been, the receiving house had needed help, and he had stayed.
 
-One attachment came from a receiving district, not the continuity office. The writer had crossed out the proposed intake and written beside it: NO STAFF FOR THESE.
+One attachment came from a receiving district, not the continuity office. The writer had crossed out the proposed intake and written NO STAFF FOR THESE beside it.
 
 Below that, the formal complaint gave way to smaller handwriting.
 
@@ -148,9 +148,9 @@ A later schedule reduced the intake.
 
 Rae put the two pages beside each other. The commissioning sheet had a column for the number of children. She ran her finger to the end of the headings. There wasn’t a column for who would feed them at night.
 
-The Estuary receiving house’s return was pinned to a request for replacement feeding equipment. Fourteen infants had arrived from an installation with a different facility number. Their release references used the same stock-and-cycle system as Miri’s records. The clerk had noted each child’s weight. Beside one weight a note ran into the margin: the child needed a warmed cot. There wasn’t one on the schedule.
+The Estuary receiving house’s return was pinned to a request for replacement feeding equipment. Fourteen infants had arrived from an installation with a different facility number. Their release references used the same stock-and-cycle system as Miri’s records. The clerk had noted each child’s weight. Beside one weight a request for a warmed cot ran into the margin. There wasn’t one on the schedule.
 
-A later return recorded the transfer of that child to a carer near the district clinic. The number followed him through both entries. Rupert put the pages beside the commissioning schedule. The administration had ordered that delivery; the house had recorded people arriving and continued accounting for them afterwards.
+A later return recorded the transfer of that child to a carer near the district clinic. The number followed him through both entries. Rupert put the pages beside the commissioning schedule. The administration had ordered that delivery. The house had recorded people arriving and continued accounting for them afterwards.
 
 Other installations had no receiving returns in the collection. The list could not tell them how many of those had worked. Rupert left those columns empty.
 
@@ -188,7 +188,7 @@ Rupert pulled the sheet out of his hands.
 
 “Careful,” said Eda.
 
-“That’s her writing,” Carter repeated. “See the little circle over the i? Used to put a heart over it when she was trying to be nice to me. Otherwise you got a circle.”
+“That’s her writing,” Carter repeated. “See the circle over the i? Used to put a heart over it when she was trying to be nice to me. Otherwise you got a circle.”
 
 Rupert angled the paper towards the light. He’d gone an awful colour.
 
@@ -226,13 +226,13 @@ He laid the page down and put a finger between the baths.
 
 “She asked me at the time how I’d go about changing from one to the other without tipping any water out. I told her how. Then she wanted to know what happened to the water in the pipe.”
 
-There was a little rectangle halfway along it. On either side a tap. Rae could just read the word in the rectangle.
+There was a rectangle halfway along it. On either side a tap. Rae could just read the word in the rectangle.
 
 *Me.*
 
 “Rupert?” she said.
 
-He’d taken a little box out of the pocket of the shorts and was holding it against the paper. When he lifted it there was a faint grey image of the drawing on the lid.
+He’d taken a box out of the pocket of the shorts and was holding it against the paper. When he lifted it there was a faint grey image of the drawing on the lid.
 
 “That’s where the spare went,” he said.
 
@@ -296,7 +296,7 @@ Carter put the screwdriver back in his pocket.
 
 “Those are the bits they used to move an intelligence,” Rupert said. “There was a name for them, which I’ve forgotten. You put one each side of the join and the rest between. The old intelligence goes on doing whatever it was doing while the new one gets settled in. If something goes wrong halfway through, the bit in the middle can talk to both.”
 
-He gave the little square a turn between his fingers.
+He gave the square a turn between his fingers.
 
 “So can you?” Rae asked.
 
@@ -336,7 +336,7 @@ There was a tremendous crash. Carter turned. The boy emerged from a clump of hyd
 
 “Well of course she bloody didn’t. You’d have given yourself back.”
 
-The little square stopped turning.
+The square stopped turning.
 
 Carter rubbed the red spot on his hand. “Wouldn’t you?”
 

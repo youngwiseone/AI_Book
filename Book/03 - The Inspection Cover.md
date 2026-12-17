@@ -62,13 +62,13 @@ Tap. Ta-tap tap.
 
 “Just let yourself in,” Carter called.
 
-Rupert entered with his usual unnecessary flourish, ducking under the slightly too-short doorframe in a grey suit and a pair of ridiculously shiny shoes. He closed the door carefully behind him and brushed imaginary dust from one sleeve.
+Rupert entered with his usual unnecessary flourish, ducking under the doorframe in a grey suit and a pair of ridiculously shiny shoes. He closed the door carefully behind him and brushed imaginary dust from one sleeve.
 
 Carter still remembered him standing on a milk crate to reach the bench, both hands on the long wrench. He’d rolled his sleeves past his elbows and still got grease on his cuffs.
 
-Chel had told Carter what Rupert was on the first day she brought him home: old artificial architecture inside a body built to pass unnoticed, recovered from technology nobody was meant to possess. Carter had looked at the frightened boy behind her and decided the useful questions could wait until after dinner. The answers never changed where Rupert slept or whose tools he was allowed to lose.
+Chel had told Carter what Rupert was on the first day she brought him home. Old artificial architecture inside a body built to pass unnoticed, recovered from technology nobody was meant to possess. Carter had looked at the frightened boy behind her and decided the useful questions could wait until after dinner. The answers never changed where Rupert slept or whose tools he was allowed to lose.
 
-Rupert had hated the shop then too, or claimed to. Hated the smell, hated the grime, hated that Carter kept old bolts sorted in coffee tins with handwritten labels instead of something sleek and indexed and civilised. Yet he had kept turning up after school, then after work, then whenever life elsewhere had become too loud. Chel used to say Rupert complained the way other people prayed: often, dramatically, and in the hope that somebody competent would intervene.
+Rupert had hated the shop then too, or claimed to. Hated the smell, hated the grime, hated that Carter kept old bolts sorted in coffee tins with handwritten labels instead of something sleek and indexed and civilised. Yet he had kept turning up after school, then after work, then whenever life elsewhere had become too loud. Chel used to say Rupert complained the way other people prayed, often, dramatically and in the hope that somebody competent would intervene.
 
 Carter dropped into his chair with his mug and set another in front of Rupert.
 
@@ -108,7 +108,7 @@ Carter turned away first, pretending to check the biscuit tin so Rupert would no
 
 “Why?” he asked.
 
-Rupert opened the file, then added one more thing to the table beside it: Chel’s old diagnostic key, scratched along one edge, unmistakable.
+Rupert opened the file. Something fell out and hit the table. Chel’s old diagnostic key, scratched along one edge, unmistakable.
 
 “Because she said you wouldn’t need to understand the coding,” Rupert said quietly. “You understand how she thought. If something in A.R.I. has been built wrong, hidden wrong, or forced to act wrong, you’d feel where the shape is off.”
 

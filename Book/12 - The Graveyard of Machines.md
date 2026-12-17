@@ -6,7 +6,7 @@ Some units carried evidence tags. Beyond the marked rows, bodies had been piled 
 
 He turned sideways to get past a lifting arm. Its fingertips scraped his coat.
 
-Memory housings stood open along the next row. The empty sockets were dry inside. Near the door, identity plates filled a bin; one had caught across its rim, held there by the screws still threaded through it.
+Memory housings stood open along the next row. The empty sockets were dry inside. Near the door, identity plates filled a bin. One had caught across its rim, held there by the screws still threaded through it.
 
 Carter moved his lamp from the plates to the blank spaces on the nearest bodies.
 
@@ -24,7 +24,7 @@ He chalked PRESSURE LIVE across the panel and moved round the arm. Whoever had d
 
 The first emergency unit had no command receiver. Soot covered the rest of the panel, but the scratches around its empty screw holes were bright.
 
-The second had been burned so thoroughly that the chassis came apart under his screwdriver. The third still had a command receiver. Beside it was an unfamiliar bridge: a thin ring of dark metal threaded with pale living tissue.
+The second had been burned so thoroughly that the chassis came apart under his screwdriver. The third still had a command receiver. Something had been fitted across it. A thin ring of dark metal threaded with pale living tissue.
 
 “There you are,” Carter said.
 
@@ -36,7 +36,7 @@ Carter photographed it before disturbing the wiring.
 
 The receiver was new. Its mounting plate wasn’t. Clona had bolted it onto a housing that carried an old maker’s stamp, the same squat little emblem people wore on work aprons for luck. Half of it had been ground away to fit the new bracket.
 
-There were no spare sockets. An adaptor the size of Carter’s fist joined the two generations. Its inspection label read INTERFACE VERIFIED. Under that, in smaller letters: INTERNAL ASSEMBLY SEALED.
+There were no spare sockets. An adaptor the size of Carter’s fist joined the two generations. Its inspection label read INTERFACE VERIFIED. In smaller letters underneath, INTERNAL ASSEMBLY SEALED.
 
 He turned it over. A hair-fine cable ran from the added bridge through the seal.
 
@@ -214,7 +214,7 @@ The door came towards him very slowly. He got his fingers in the gap and pulled.
 
 A white coat had been caught round the handle. Without the pressure to keep it up, it slid to the floor. There was a brown smear on the cuff. Beyond it, Western stair went up towards a square of starless sky.
 
-It should have been impossible to get any pressure in a stairwell with the roof off.
+A hell of a draught for a stairwell with the roof off.
 
 He went up three steps. Air whistled past his ears. Halfway to the landing it stopped.
 

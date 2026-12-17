@@ -10,7 +10,7 @@ Rae woke to the sound of Carter swearing at LaN.
 
 “It had been walking in circles.”
 
-Rae opened her eyes. The workshop came into focus slowly: lamps hung from patched beams, tools arranged according to a logic only Carter understood, rain silvering the high windows. She lay on a narrow bed beside the office wearing a shirt large enough to contain a smaller person alongside her. Machine oil had left a crescent on one cuff.
+Rae opened her eyes. The workshop came into focus slowly. Lamps hung from patched beams, tools arranged according to a logic only Carter understood, rain silvering the high windows. She lay on a narrow bed beside the office wearing a shirt large enough to contain a smaller person alongside her. Machine oil had left a crescent on one cuff.
 
 Bandages tightened around her ribs when she breathed.
 
@@ -188,11 +188,11 @@ He put the number on his screen. It matched the one on the paper strip at Clona 
 
 The answer came too quickly to be performance.
 
-LaN climbed onto the bench. “Probability note: statements of absolute trust often precede especially poor decisions.”
+LaN climbed onto the bench. “You’ve known him a lot longer than I have. Does he always put his fingers in a live socket to check the power?”
 
-Carter glared at him. “Did you put that in there?”
+Carter looked at Rae. “Where’d he get that from?”
 
-Rae managed a painful smile. “He’s always been dramatic.”
+Rae managed a painful smile. “I think he picked that one up from you.”
 
 Rae set the plain black field communicator beside LaN. Carter took the flower-painted set out of his own coat and checked its battery.
 
@@ -256,7 +256,7 @@ He moved the saucepan half an inch. The spoon completed another circuit and caug
 
 “Bowl cupboard. Behind you.”
 
-She turned her chair rather than twist towards the cupboard, and slid two bowls out while he loosened the clamp. He pulled a cord hanging beside the table; the extractor rattled awake above the stove.
+She turned her chair rather than twist towards the cupboard, and slid two bowls out while he loosened the clamp. He pulled a cord hanging beside the table. The extractor rattled awake above the stove.
 
 Rae looked from the cord beside her chair to the switch above the stove.
 
@@ -344,7 +344,7 @@ Carter came back in with a glass of water. “She’s telling you about the span
 
 “Lies.”
 
-“Got a little mark round there still, haven’t you?”
+“Got a mark round there still, haven’t you?”
 
 Carter put the water down and left.
 

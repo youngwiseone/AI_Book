@@ -10,7 +10,7 @@ Rae stopped where the passage from the Hive met the square. Beyond the fountain,
 
 LaN tightened his grip on Rae’s shoulder. His display flickered with motion flags only she could see.
 
-“Current estimate: one thousand three hundred and twelve people,” he said. “Twenty-three people in matching jackets. Sixteen armed security. One pastry cart maintaining admirable discipline.”
+“I make it one thousand three hundred and twelve people,” he said. “Twenty-three people in matching jackets. Sixteen armed security. One pastry cart maintaining admirable discipline.”
 
 “I respect the professionalism under pressure,” Rae said, looking across at the pastry cart.
 
@@ -130,7 +130,7 @@ Rae held out her hand for the paper. He did not let go of it.
 
 “Then you can copy it. I need the original.”
 
-Rae parted her coat just enough for LaN’s lens. The man held the notice steady, then turned it over. On the back was a residents’ contact number and a name: Tom Vale. He folded the notice shut before the rain could reach the writing.
+Rae parted her coat just enough for LaN’s lens. The man held the notice steady, then turned it over. On the back was a residents’ contact number and the name Tom Vale. He folded the notice shut before the rain could reach the writing.
 
 “If you find out, tell us,” he said. “Not just the people who’ve already picked a side.”
 
@@ -150,7 +150,7 @@ She touched the scar above her lip with the back of one finger and dropped her h
 
 “I’d ask them if Blade’s hands count.”
 
-LaN’s optics narrowed. “Additional note: the grey-jacket group entered the square from three different access points at almost the same time.”
+LaN’s optics narrowed. “The grey-jacket group entered the square from three different access points at almost the same time.”
 
 “Organised,” Rae said.
 
@@ -186,7 +186,7 @@ The end of a security barrier slewed towards Rae. Carter caught it with both han
 
 “This way!” he barked.
 
-Rae turned sideways with the child. The little yellow sleeve caught on a bolt; she pulled it free just as the mother got a hand around the girl’s waist. The mother took her full weight at once and staggered. Rae steadied them both.
+Rae turned sideways with the child. The little yellow sleeve caught on a bolt. She pulled it free just as the mother got a hand around the girl’s waist. The mother took her full weight at once and staggered. Rae steadied them both.
 
 “Take the south steps,” she said. “Don’t stop in the transit arch. Keep moving until you’re out of the square.”
 
@@ -216,7 +216,7 @@ A delivery driver had stopped at the dead gate to their platform. His loaded tro
 
 A woman in a patched maintenance coat squeezed past the trolley. Bony ridges ran from her jaw into the collar. A temple badge had been sewn over an older transit badge, leaving its orange edge visible.
 
-She touched a little ceramic plate hanging at her throat. It was a broken piece of circuitry, its gold tracks rubbed dull. A little sunburst was stamped in one corner; years of thumbs had taken most of the rays off.
+She touched a little ceramic plate hanging at her throat. It was a broken piece of circuitry, its gold tracks rubbed dull. A little sunburst was stamped in one corner. Years of thumbs had taken most of the rays off.
 
 “Keep the lost,” she said. “Bring the living home.”
 
@@ -254,7 +254,7 @@ Rae had seen people kneel before pieces like it in the old districts. Asher call
 
 “Train’s coming. Go.”
 
-They went through onto the platform as the train doors opened. Rae checked the permit. The time lost underground and in the square had left them little room for another delay.
+They went through onto the platform as the train doors opened. Rae checked the permit. The time lost underground and in the square had left them room for another delay.
 
 Carter waited until she had stepped aboard. Then he drew a small, plain black radio from his jacket.
 
@@ -276,7 +276,7 @@ The doors closed. The carriage jolted into motion.
 
 It was more crowded than usual for the hour, but still quieter than the square. A child slept against his father’s shoulder with tear salt still drying on his face. Two office workers muttered over a frozen civic app that kept refreshing to the same emergency seal. The lights at each platform caught the pin on a woman’s memorial ribbon. She kept her face to the window.
 
-Beyond the window, delivery drones stacked over a loading lane waiting for reroutes. At a clinic entrance, the queue had bent out under the rain shelter and around the corner. The city still functioned. Their train stopped at the next station; people got off, others made room. Rae checked the permit again and put it away.
+Beyond the window, delivery drones stacked over a loading lane waiting for reroutes. At a clinic entrance, the queue had bent out under the rain shelter and around the corner. The city still functioned. Their train stopped at the next station. People got off, others made room. Rae checked the permit again and put it away.
 
 Beside her, Carter looked out at the darkening districts.
 

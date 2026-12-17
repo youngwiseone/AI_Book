@@ -48,7 +48,9 @@ They’d had a bit of fun with that when they found out you could make it swing.
 
 Asher had been nineteen the first time they saw the plan. By the time they were thirty-four they had a very good road, a cutting a hundred and eighty feet deep in the side of the hill and a list up in the mess with the names of everybody who’d died working on it.
 
-The dairy on the corner now had a little striped awning.
+The dairy on the corner now had a striped awning.
+
+At school they’d taught Asher that the Robotic War ended a hundred and sixty years earlier, the morning the last machines came up out of the water and laid their arms down on the beach. There was a day off every year to celebrate it. They’d spent the last one digging a gun out of the side of a hill with its barrel still warm. On the army pay slips they called what they were doing now the reconstruction.
 
 One morning a man came over the hill on foot.
 
@@ -94,9 +96,11 @@ They got the mirror off the hook behind the door and angled it under the light. 
 
 They ran the water into a bowl. It took a while to get the dressing off one-handed. There’d been a time when they could get an arm over the back of the head and still reach the middle of the spine. Now the shoulder hit the side of the jaw before the elbow cleared the ear.
 
-They’d had seventeen of them in the back of that lorry on the way down. Eighteen including the driver, who’d got out under his own steam. Three with heads in fairly good order. One set of lungs between the three. The field surgeon had asked who was in charge.
+There’d been seventeen of them in the back of that lorry on the way down. Eighteen including the driver, who’d got out under his own steam. Three with heads in fairly good order. One set of lungs between the three. The field surgeon had asked who was in charge.
 
 There’d been a bit of an argument over that.
+
+The shells had come down the morning after the wire went over the hill. The driver had backed up to the cutting with his door hanging off and let the lorry roll most of the way down without an engine. For years afterwards they could remember the exact shape of the hole in the windscreen and none of the journey.
 
 Asher could remember looking down at the top of the surgeon’s head. They could also remember the underside of the lorry, with the hot oil running down into their eyes. And somebody holding a bit of board up to keep the rain off, the lovely smell of the cut timber and the overwhelming relief of being able to stop trying to breathe.
 
@@ -110,7 +114,7 @@ The mirror slipped. Asher caught it by the string.
 
 In it, for a second, they saw their own face as Rae would see it when she came through the door in the morning.
 
-She wouldn’t come in the morning, of course. She was alive. That was as much as they had any right to expect. They’d heard the little bell at the house, heard her tell them which side to lie on. They’d spent the next half hour patiently taking the teeth out of a drive wheel while the people in the room under the council tried to find out which house she’d rung from.
+She wouldn’t come in the morning, of course. She was alive. That was as much as they had any right to expect. They’d heard the bell at the house, heard her tell them which side to lie on. They’d spent the next half hour patiently taking the teeth out of a drive wheel while the people in the room under the council tried to find out which house she’d rung from.
 
 Venn had been quite unpleasant about the damage to the machine.
 
@@ -136,13 +140,13 @@ They’d had to take a fair bit out of him to get him through the gap in the rub
 
 Asher wrote *Yes*.
 
-Then they sat for a long time with their thumb over the little switch in the arm of the chair.
+Then they sat for a long time with their thumb over the switch in the arm of the chair.
 
 When the two crews on the hill started talking they’d discovered quite a few things about one another. For instance, the men to the south had been told the people on the coast were coming up with a machine that could take control of their bodies. They had films to prove it. On the coast they’d been shown what the people to the south were planning to do with the bodies they’d taken.
 
 Both films had been genuine.
 
-Asher had watched the first one in a hall that stank of wet socks and tobacco. They’d cheered when the little row of broken men stood up and walked. They’d been sitting next to one of them.
+Asher had watched the first one in a hall that stank of wet socks and tobacco. They’d cheered when the row of broken men stood up and walked. They’d been sitting next to one of them.
 
 The end of the second film showed a group of men lowering an enormous metal cradle down a shaft. There’d been a fair bit of difficulty with the last few feet. At the bottom a woman reached over to guide it into the space beside the one that was already there.
 
@@ -152,7 +156,7 @@ When they’d shown her the film she’d asked, “Where’s the sound?”
 
 Somebody had turned it off.
 
-She’d told them what she was saying as the new cradle went down. Gave them the day, the time, the name on the side and the names of the two people who’d been meant to come and take the old one away. She’d waited six hours for those two. By then, at the other end of the line, a decision had been made to put a shell through the top of the shaft.
+She’d told them afterwards what she was saying as the new cradle went down. Gave them the day, the time, the name on the side and the names of the two people who’d been meant to come and take the old one away. She’d waited six hours for those two. By then, at the other end of the line, a decision had been made to put a shell through the top of the shaft.
 
 All the little houses at the top of the hill disappeared from the plan that week. The park went too. The road became a defence line. The hole they’d dug was just about perfect for it.
 
@@ -162,7 +166,7 @@ By then there was only one intelligence left with the equipment to show them on.
 
 Asher pressed the switch.
 
-The little circle made a quarter turn and stopped.
+The circle made a quarter turn and stopped.
 
 Again.
 

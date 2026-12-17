@@ -158,7 +158,7 @@ Blade looked at him for a moment, then took a pen out of Rupert’s jacket pocke
 
 *Asher.*
 
-Rupert had seen the name before. In Chel’s little kitchen diary, between the cost of a new shower fitting and a complaint about a man who’d parked over the drive, she’d written *Ask Asher where the spare went.*
+Rupert had seen the name before. In Chel’s kitchen diary, between the cost of a new shower fitting and a complaint about a man who’d parked over the drive, she’d written *Ask Asher where the spare went.*
 
 He’d spent a fair bit of time trying to establish whether she meant the man, the car or something to do with the shower.
 
@@ -184,7 +184,7 @@ Blade went down another step. The water reached his knee.
 
 “There’s a pump behind the door. Be a good lad and turn it on.”
 
-Rupert found the pump. There was a laminated card attached to the casing with a drawing of two hands, a circle and a list of instructions in the little square lettering the temple used for people with very good eyesight.
+Rupert found the pump. There was a laminated card attached to the casing with a drawing of two hands, a circle and a list of instructions in the square lettering the temple used for people with very good eyesight.
 
 He knew the first verse by heart.
 

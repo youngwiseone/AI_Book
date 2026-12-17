@@ -142,7 +142,7 @@ The fridge came on. Something in the back of it started to rattle.
 
 He touched the little pin.
 
-“Got the toe out and stuck it in there. You try making yourself do that when half of you is quite happy with the way things are going.”
+“Remember the bloke in the lift with the loose toe? They give him a bag of spares. I had one in my wallet. Got it in under the loop and twisted. You try making yourself do that when half of you is quite happy with the way things are going.”
 
 Rae’s mouth had gone dry.
 

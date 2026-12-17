@@ -84,7 +84,7 @@ Rupert had a nasty feeling he knew.
 
 “I think if I asked her she’d give me a perfectly good reason for every decision she’s made in the last seven years. I’d like to know whether we can still tell her to do something she thinks is a bad idea.”
 
-He put a finger on the little black lead.
+He put a finger on the black lead.
 
 “On Thursday we were going to find out.”
 
@@ -106,7 +106,7 @@ Rupert made himself keep still.
 
 Venn looked at him.
 
-“On Tuesday,” Rupert said. He’d had a message from LaN on the way down from the gallery. “The order you gave him was for Tuesday. Someone who was there remembers it rather well.”
+“On Tuesday,” Rupert said. LaN had sent him a note about the fault with the shutter. It had taken him most of the walk over from the gallery to get the man who’d run the drill on the phone. “The order you gave him was for Tuesday. Someone who was there remembers it rather well.”
 
 Venn opened his slate. He’d begun to type before he stopped.
 

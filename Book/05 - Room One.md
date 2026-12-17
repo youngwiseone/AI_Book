@@ -12,7 +12,7 @@ Rae knew the waiting room from years of debriefings. They’d changed the chairs
 
 Rae let out a small laugh at that.
 
-Yesterday’s call had come without explanation, only a priority code usually reserved for bomb threats, missing council members, or crimes the government preferred to name before the evidence did. She had already been waiting more than an hour. Typical. Catastrophe for everyone else. Delay for the people tasked with cleaning it up.
+She knew the priority code on yesterday’s call. Bomb threats, missing council members and crimes the government preferred to name before the evidence came in. She had already been waiting more than an hour. Typical. Catastrophe for everyone else. Delay for the people tasked with cleaning it up.
 
 She stretched the stiffness from her shoulders and set her empty coffee mug on the scarred side table beside her. Blue light from LaN’s display glanced off the ceramic and danced across the ceiling. For a moment it reminded her of sun on salt water, and of the coast near the town she had not visited in years.
 
@@ -28,7 +28,7 @@ LaN turned his screen towards her.
 
 She held out her arm. He climbed onto her shoulder, adjusted his grip and thanked her. Rae waited until he was settled before getting up.
 
-The receptionist looked up from a call as they passed. Rae gave her a small wave; the woman returned it with two fingers still holding her pen. LaN flashed their credentials, and the inner doors opened onto a long hallway that lit itself segment by segment as they walked.
+The receptionist looked up from a call as they passed. Rae gave her a small wave. The woman returned it with two fingers still holding her pen. LaN flashed their credentials, and the inner doors opened onto a long hallway that lit itself segment by segment as they walked.
 
 Under a poster that read `Pursuing quality with a human touch` hung a photograph of a ward reopening. The brass strip named the people holding the scissors. At the edge of the photograph, a nurse was steadying a patient’s drip stand.
 
@@ -176,6 +176,8 @@ He turned the screen so she could read it. The request included his office. Its 
 
 LaN filed a copy of the pending request beside the shutter footage reference.
 
+Blade set the footage running again, this time at normal speed. Something flickered at the edge of Rae’s vision.
+
 “Hang on. Go back.”
 
 Blade stopped the image.
@@ -266,7 +268,7 @@ Blade gave her a look.
 
 “Right,” she said. “I’d like to have a word with her about that as well.”
 
-Rae sat back. “Now I’ll talk to A.R.I.”
+Rae pushed her chair back. “Come on then. Let’s go and see her.”
 
 Blade stood and nudged the drawer shut with his hip. Across the room he keyed open what Rae had taken for a cupboard, tapping in the number with the tip of one talon.
 

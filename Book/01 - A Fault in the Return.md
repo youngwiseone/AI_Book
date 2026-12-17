@@ -1,10 +1,10 @@
 # Chapter 1 · A Fault in the Return
 
-The morning of the Clona explosion A.R.I. had been trying to get a duck out of a lift.
+On the morning of the Clona explosion, A.R.I. had been trying to get a duck out of a lift.
 
 It was a big white bastard of a thing, according to the rather flustered gentleman on the sixth floor. He’d managed to get his children past it on the way to school. Getting the pram back in was proving difficult.
 
-She’d taken the lift to the ground floor, opened both sets of doors and left them open. The duck went with it. It stayed in the lift.
+She’d taken the lift to the ground floor, opened both sets of doors and left them open. The duck walked as far as the door, had a look at the foyer and went back in.
 
 She’d tried the roof.
 
@@ -58,7 +58,7 @@ She replayed the last seconds before the blast. The pressure climbed. Two readin
 
 Her other records ran through the same interval without a gap. In the factory’s reply, 0.8 seconds were missing. The timestamps on either side were intact.
 
-The council requested a meeting. In her public room, A.R.I. shaped an avatar in front of the forest wall Chel had chosen for her. Water ran in a groove in the dark stone. Chel had left a little gap in the recorded birdsong so people could hear it. A.R.I. knew exactly when the gap would come.
+Just before five, the council requested a meeting. In her public room, A.R.I. shaped an avatar in front of the forest wall Chel had chosen for her. Water ran in a groove in the dark stone. Chel had left a little gap in the recorded birdsong so people could hear it. A.R.I. knew exactly when the gap would come.
 
 Councillor Venn did not sit. He filled the space in front of her dais in an expensive coat that strained slightly at the buttons. Gold glinted at his fingers as he set his slate down. Its screen showed a row of unanswered calls.
 
@@ -80,7 +80,7 @@ Venn sent a photograph of the transfer slip the woman had brought. Below her hus
 
 “And yet people died.”
 
-A.R.I. could have listed the dead. Two hundred and fourteen confirmed. Fifty-seven more in critical decline. Twenty-six had escaped the outer lanes, though none without injury. She could have recited ages, occupations, next of kin, debt burdens, medication schedules, and the precise minute each family had been notified. Instead she said, “Yes.”
+A.R.I. could have listed the dead. Two hundred and fourteen confirmed. Fifty-seven more in critical decline. Twenty-six out of the outer lanes with lesser injuries. She was still trying to get the names on the last nine out of the western stair matched to that list. She could have recited ages, occupations, next of kin, debt burdens, medication schedules, and the precise minute each family had been notified. Instead she said, “Yes.”
 
 Venn turned his slate over. The list of unanswered calls disappeared under the investigation order. It already named the bio-enhanced officials who would oversee the response.
 
@@ -104,9 +104,9 @@ Blade Nathan stood half a pace behind the others, his altered frame held in care
 
 “If public confidence is the concern,” Blade said, “include outside specialists. Rae Anderson for independent investigative review. Carter Mitchell for physical systems analysis. It will read as due diligence rather than containment.”
 
-Rae Anderson: investigator, hacker, hostile to enhancement culture, multiple disciplinary commendations for insubordination in pursuit of evidence.
+Rae Anderson had three commendations and two disciplinary warnings for what appeared to be the same piece of work. She’d broken into a transit office to prove somebody had altered the maintenance logs.
 
-Carter Mitchell: mechanic, hardware specialist, former spouse of Chel Mitchell, documented distrust of artificial intelligence, unusually high success rate in failure analysis across unrelated systems.
+Carter Mitchell was a mechanic. She knew considerably more about Carter Mitchell than she had any business knowing. Chel used to bring her their arguments to see which of them was right.
 
 What on earth had Blade told them to get Carter Mitchell in here?
 

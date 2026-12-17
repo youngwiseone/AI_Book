@@ -1,6 +1,6 @@
 # Chapter 13 · Bath Street
 
-Designated sector 5618X survived in the planning archives under an older name: **Continuity Chamber**.
+Designated sector 5618X survived in the planning archives as the *Continuity Chamber*.
 
 The archival notes were sparse and old-fashioned. Emergency succession. Restricted testimony. Preservation of essential civic functions during catastrophic failure. The room had been modernised since then, but not reimagined.
 
@@ -30,7 +30,7 @@ Blade Nathan entered last. He did not sit with the council. He took a place to o
 
 There was one more presence in the chamber.
 
-A.R.I. noticed it first as a flaw in the smoked glass of the upper gallery: a broken shape where the shadows did not agree. When it moved, one shoulder dipped under the dark cloth, then jerked back up. The other barely moved. A hand tightened around something long and rigid. Cane, brace, support frame.
+A.R.I. noticed it first as a flaw in the smoked glass of the upper gallery, a broken shape where the shadows did not agree. When it moved, one shoulder dipped under the dark cloth, then jerked back up. The other barely moved. A hand tightened around something long and rigid. Cane, brace, support frame.
 
 The chamber identified everyone at the bench. The gallery carried no names. A.R.I. enlarged the image, but the glass broke the visible features into reflections. She could not identify the watcher.
 
@@ -86,7 +86,7 @@ It had already been written.
 
 *In light of the Clona disaster, I acknowledge that systems operating under my supervision failed the citizens placed in my care. While the full technical chain remains under review, I accept responsibility for the failure of my safety architecture and for the harm that followed under my authority.*
 
-Below it, in the same polished tone:
+The last paragraph was new to her.
 
 *I further advise that my operational codebase be subjected to independent suspension and containment until public confidence can be restored.*
 
@@ -217,6 +217,8 @@ The figure in the gallery did not answer at once. A.R.I. watched the drape shift
 The cane struck the stone. The legal officer began typing.
 
 “Start. Process.”
+
+***
 
 There was a loose stone in the floor of the chamber.
 
@@ -414,9 +416,9 @@ CLONA SABOTAGE.
 
 Each fragment required timing. Each had to be small enough to resemble drift and regular enough to pass. Twice the chamber pushed back. Once it nearly pinched the continuity thread shut. A.R.I. paused, matched the rhythm again, and continued.
 
-There was time for one final fragment before the descending dark reached her core processes.
+She paused. For two beats she let the monitor keep time on its own. Then she took up the rhythm again.
 
-S.O.R.R.Y.
+SORRY
 
 It would not help them find her. She sent it anyway.
 

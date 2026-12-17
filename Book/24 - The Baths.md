@@ -212,7 +212,7 @@ She crawled along to the next one.
 
 “And this one.”
 
-There were little outlines in the residue on the glass. Places somebody had wiped with a circular motion to see inside. On the end of one a little row of animals had been stuck on with coloured tape. A pig, a rabbit and something with too many legs. On the next one somebody had put a photograph of a woman in a garden. The colours had faded right out of everything except her dress.
+There were little outlines in the residue on the glass. Places somebody had wiped with a circular motion to see inside. On the end of one a row of animals had been stuck on with coloured tape. A pig, a rabbit and something with too many legs. On the next one somebody had put a photograph of a woman in a garden. The colours had faded right out of everything except her dress.
 
 Rae sat down on the concrete.
 
@@ -344,7 +344,7 @@ He gave the box a little shake.
 
 “Somebody’s paid good money for a switch that only says yes.”
 
-LaN lit the back of the board. A little black lead had been clipped across the red light as well. It ran in the opposite direction to the others, up the back of a pipe and into the base of an old speaking cup.
+LaN lit the back of the board. A black lead had been clipped across the red light as well. It ran in the opposite direction to the others, up the back of a pipe and into the base of an old speaking cup.
 
 “No,” Rae said. “Someone was listening for a no.”
 

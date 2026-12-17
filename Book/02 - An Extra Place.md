@@ -96,7 +96,7 @@ She knew what they meant. “They’d taken a hundred and eighty out when I left
 
 “Doesn’t stop me worrying.”
 
-They reached for the salt. The ends of the talons caught the little plastic lid and sent the whole lot over the table. For a couple of seconds nothing happened. Then the big hand came down flat, spreading salt and chips across the boards.
+They reached for the salt. The ends of the talons caught the plastic lid and sent the whole lot over the table. For a couple of seconds nothing happened. Then the big hand came down flat, spreading salt and chips across the boards.
 
 “Shit!”
 
@@ -252,7 +252,7 @@ She gave up.
 
 Somewhere inside the house a bell rang three times. On the third, Asher took a great lungful of air. The tendons went slack at the side of their neck.
 
-Rae remembered a much smaller bell, hanging above the door of a draughty room. People getting up from beds when it rang. A woman with part of her face missing lifting her high enough to see out a little square window in the door.
+Rae remembered a much smaller bell, hanging above the door of a draughty room. People getting up from beds when it rang. A woman with part of her face missing lifting her high enough to see out a square window in the door.
 
 She’d forgotten the woman entirely until now.
 

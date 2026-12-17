@@ -88,7 +88,7 @@ The last time Carter had seen the washhouse from this side, a girl with an enorm
 
 Miri looked up. “I hope not.”
 
-She gave them each a brown coat with the temple sunburst across the back. Rae took a pencil out of hers, made a little mark on the lapel and asked him whether he could see it. He could. She moved it half an inch to the right and asked again.
+She gave them each a brown coat with the temple sunburst across the back. Rae took a pencil out of hers, made a mark on the lapel and asked him whether he could see it. He could. She moved it half an inch to the right and asked again.
 
 “You all right?”
 
@@ -120,7 +120,7 @@ Inside, a row of people waited at a counter beneath a sunburst the size of a car
 
 Miri came back with a ring of keys and a job sheet from the last repairer.
 
-“Which one of you is the replacement?”
+“Which one of you am I putting down as the replacement?”
 
 Carter looked down at himself.
 
@@ -176,7 +176,7 @@ Miri shut her eyes briefly.
 
 He measured the recess before answering.
 
-Rae stood in the doorway while they discussed delivery and fitting. Beside the pump, old labels had been pasted over one another until their edges made a little shelf. The lowest carried the same service number as Miri’s book. Under it, in small square lettering, was a word she had seen in Asher’s notes.
+Rae stood in the doorway while they discussed delivery and fitting. Beside the pump, old labels had been pasted over one another until their edges made a shelf. The lowest carried the same service number as Miri’s book. Under it, in small square lettering, was a word she had seen in Asher’s notes.
 
 RESTORATION.
 
@@ -192,7 +192,7 @@ Miri turned back a handful of pages. Baths. Sterilising rooms. A list of fitting
 
 “Depends which part,” she said. “People have been washing here longer than I’ve been keeping keys.”
 
-Rae recognised the notation beside one branch: an old biological tolerance mark. Asher had used it when teaching her how to tell a tissue circuit from a cooling line. She touched the paper beside it, not the mark itself.
+Rae recognised the old biological tolerance mark beside one branch. Asher had used it when teaching her how to tell a tissue circuit from a cooling line. She touched the paper beside it, not the mark itself.
 
 “Can I copy this?”
 
@@ -216,7 +216,7 @@ The pump restarted with a cough. Water filled the testing jug without the burst 
 
 They waited through three more cycles. Carter wrote TEMPORARY on the job sheet and underlined the date of his return visit.
 
-At the counter, the attendant set out two cups. One went beneath the first warm tap; the other held the day’s first tokens. Miri dipped two fingers in the water and touched the sunburst. Then she brought the book back.
+At the counter, the attendant set out two cups. One went beneath the first warm tap. The other held the day’s first tokens. Miri dipped two fingers in the water and touched the sunburst. Then she brought the book back.
 
 Carter moved his tools off the dry end of the table so she could open it.
 
@@ -300,7 +300,7 @@ LaN lowered the lamp. Rae matched the numbered outlets to the shell, one at a ti
 
 “Part of it could. But this begins before there’s a child to put into one.”
 
-LaN climbed onto the shelf and lit the back of the folder. There were records beyond the instructions: cycles started, cycles stopped, replacements fitted. Several pages had been removed. What remained included rows of release references with destinations in another hand.
+LaN climbed onto the shelf and lit the back of the folder. Beyond the instructions the operators had kept a running tally of starts, stops and replacement parts. Several pages had been removed. What remained included rows of release references with destinations in another hand.
 
 Rae reached for the next sheet too quickly. The ring caught it.
 

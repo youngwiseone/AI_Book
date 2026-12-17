@@ -30,7 +30,7 @@ He arrived at the back of the temple at a quarter past nine, let himself in thro
 
 “Go round.”
 
-He worked his way round three rows of washing, ducking under a sheet that smelt strongly of bleach. A heater was going full bore in the little room at the foot of the stairs. On the bench beside it lay the remains of somebody’s dinner and a collection of little brass screws sorted into the hollows of an egg carton.
+He worked his way round three rows of washing, ducking under a sheet that smelt strongly of bleach. A heater was going full bore in the room at the foot of the stairs. On the bench beside it lay the remains of somebody’s dinner and a collection of little brass screws sorted into the hollows of an egg carton.
 
 “Thought you’d be at work,” Miri said.
 
@@ -230,7 +230,7 @@ He looked towards the wrong pipe. She moved her voice to that one.
 
 “She did. I learnt most of it from her.”
 
-In A.R.I.’s copy of the afternoon Chel was kneeling on a chair with her shoes off, trying to get a cable through the hole in the back of a desk. Rupert was looking down into a camera on the seat beside her. He was considerably younger than he was now. She’d asked him why he bothered to grow.
+In A.R.I.’s copy of the afternoon Chel was kneeling on a chair with her shoes off, trying to get a cable through the hole in the back of a desk. Rupert was looking down into a camera on the seat beside her. He was young enough to think the hair hanging over one eye was an improvement. She’d asked him why he bothered to grow.
 
 He’d said he wanted to be taller than Carter.
 
@@ -386,7 +386,7 @@ Below him the door to the stairs scraped open. Miri called up that she was locki
 
 “I have something for you.”
 
-A little square of light opened above his wrist. A man got into a lift with a duck.
+A square of light opened above his wrist. A man got into a lift with a duck.
 
 By the time he reached the street he’d watched it four times. He kept it open while he unlocked the door to his flat. Inside, the kitchen lights came on, a pan began to warm on the hob and a pleasant voice asked whether he’d like the usual.
 

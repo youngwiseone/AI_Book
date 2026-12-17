@@ -68,7 +68,7 @@ Carter folded one of the slips into his pocket. Rupert put another inside the bo
 
 “No, not especially. I’ve just had what I very much hope will turn out to be the worst day of my working life.”
 
-He told him about the room under the choir, and the pictures in the little row of squares. He told him what Venn had said about the orchards and the school. While he talked, he pulled the motor out of the little device he kept his pen in and turned it over and over until Carter reached across and took it off him.
+He told him about the room under the choir, and the pictures in the row of squares. He told him what Venn had said about the orchards and the school. While he talked, he pulled the motor out of the device he kept his pen in and turned it over and over until Carter reached across and took it off him.
 
 “And what are you fiddling with that for?”
 
@@ -252,7 +252,7 @@ Rupert adjusted the lead.
 
 The response was immediate.
 
-His wrist display filled with two overlapping architectures. One was the command bridge from Clona. The other was biological: chemical triggers, impulse timing, and a network map shaped around enhanced nervous systems.
+His wrist display filled with two overlapping architectures. One was the command bridge from Clona. On the other he could see the chemical triggers, the impulse timing and a network map shaped around enhanced nervous systems.
 
 Points of light spread across the city.
 
@@ -260,7 +260,7 @@ Dozens.
 
 Then hundreds.
 
-“It isn’t only factory hardware,” Rupert said. “These are people.”
+“They’re still on it,” Rupert said. “These are people.”
 
 “Controlled people.”
 
@@ -443,6 +443,8 @@ Rupert went still in Carter’s arms.
 The hunter struck the inner pane. Glass tinkled onto the sill.
 
 Carter pressed his forehead to Rupert’s for one impossible second. Then he laid him gently beneath the table, took the flower-painted communicator from his pocket, and placed Rupert’s hand around it.
+
+Rupert’s pen rolled off the table. Carter caught it out of habit. The end had come loose again. He shoved both pieces into his pocket.
 
 The hunter broke through.
 
