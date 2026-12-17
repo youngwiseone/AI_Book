@@ -176,8 +176,6 @@ A pause. A swallow. A shudder through the chest.
 
 "Judgment."
 
-The word landed in the room like something ritual.
-
 "We can..." Another breath dragged rough across damaged tissue. "Study. Map."
 
 The figure turned towards A.R.I. She waited for a question she could answer, or an allegation she could challenge.
